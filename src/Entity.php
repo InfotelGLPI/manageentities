@@ -222,11 +222,12 @@ class Entity extends CommonGLPI
     }
 
     /**
-     * Badges of the tab: proposals in progress, won and lost, each one opening the list of its status
+     * Badges of the tab: proposals in progress, to send, won and lost, each one opening the list of
+     * its status
      *
      * @param array<int> $entities
      *
-     * @return list<array{label: string, count: int, color: string, icon: string, url: string}>
+     * @return list<array{label: string, count: int, color: string, icon: string, url: string, filter?: int}>
      */
     private static function getProposalBadges(array $entities): array
     {
@@ -247,6 +248,16 @@ class Entity extends CommonGLPI
                 'color' => 'blue',
                 'icon'  => 'ti ti-progress',
                 'url'   => $url('open'),
+            ],
+            [
+                // Generated, not sent to the prospect yet
+                'label'  => __('Proposals to send', 'manageentities'),
+                'count'  => $counts[PresaleProposal::STATUS_GENERATED],
+                'color'  => 'orange',
+                'icon'   => 'ti ti-send',
+                'url'    => $url(PresaleProposal::STATUS_GENERATED),
+                // Without link (a customer), the badge filters the list of the tab
+                'filter' => PresaleProposal::STATUS_GENERATED,
             ],
             [
                 'label' => __('Proposals won', 'manageentities'),
@@ -1112,7 +1123,7 @@ class Entity extends CommonGLPI
         // UTF-8 BOM for Excel
         fwrite($out, "\xEF\xBB\xBF");
         foreach (self::getReferencesCsvRows($year) as $row) {
-            fputcsv($out, $row, ';');
+            fputcsv($out, $row, ';', '"', '');
         }
         rewind($out);
         $csv = (string) stream_get_contents($out);

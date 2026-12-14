@@ -144,6 +144,60 @@ class DashboardTabsTest extends DbTestCase
         $this->assertStringContainsString('border-red', $html);
     }
 
+    public function testContractBadgesAreShownAloneAsInTheSummaryCard(): void
+    {
+        global $DB;
+
+        $this->login();
+        $child_1 = getItemByTypeName(\Entity::class, '_test_child_1', true);
+        $DB->update(Config::getTable(), [
+            'use_editorsubscriptions'    => 1,
+            'contract_states'            => null,
+            'wizard_archive_entities_id' => 0,
+        ], ['id' => 1]);
+        (new \ReflectionProperty(Config::class, 'instance'))->setValue(null, null);
+        $contracts_id = (int) $this->createItem(\Contract::class, ['name' => 'Ongoing', 'entities_id' => $child_1])->getID();
+        $DB->insert(\GlpiPlugin\Manageentities\Contract::getTable(), ['contracts_id' => $contracts_id, 'entities_id' => $child_1]);
+        $this->createItem(ContractDay::class, [
+            'name'                                    => 'Period',
+            'entities_id'                             => $child_1,
+            'contracts_id'                            => $contracts_id,
+            'plugin_manageentities_contractstates_id' => $this->createItem(ContractState::class, ['name' => 'Open', 'is_closed' => 0])->getID(),
+            'nbday'                                   => 5,
+        ]);
+
+        $loader = \Glpi\Application\View\TemplateRenderer::getInstance()->getEnvironment()->getLoader();
+        if ($loader instanceof \Twig\Loader\FilesystemLoader && !in_array('manageentities', $loader->getNamespaces(), true)) {
+            $loader->addPath(dirname(__DIR__, 2) . '/templates', 'manageentities');
+        }
+        $render = static function (callable $show) use ($child_1): string {
+            ob_start();
+            try {
+                $show($child_1);
+            } finally {
+                $html = (string) ob_get_clean();
+            }
+            return $html;
+        };
+        $badges  = $render([CustomerSummary::class, 'showContractBadges']);
+        $summary = $render([CustomerSummary::class, 'show']);
+
+        // The contract and the subscription, nothing else of the card
+        $this->assertStringContainsString('me-contract-badges', $badges);
+        $this->assertStringContainsString('ti-file-contract', $badges);
+        $this->assertStringContainsString('ti-certificate', $badges);
+        $this->assertStringNotContainsString('_test_child_1', $badges);
+        $this->assertStringNotContainsString('ti-receipt-off', $badges);
+        // The same badges as the card: one template for both
+        $this->assertStringContainsString('ti-file-contract', $summary);
+        $this->assertStringContainsString('ti-certificate', $summary);
+        $this->assertStringContainsString('ti-receipt-off', $summary);
+        $this->assertSame(
+            substr_count($summary, 'border-2 h-100') - 1,
+            substr_count($badges, 'border-2 h-100'),
+        );
+    }
+
     public function testTheTabIsKeptOnceAfterAPostedForm(): void
     {
         $this->assertFalse(Entity::consumeKeepTab());

@@ -751,7 +751,7 @@ class DirectHelpdesk extends CommonDBTM
                 : __('Unbilled hours', 'manageentities'),
             __('Oldest intervention', 'manageentities'),
             sprintf(__('More than %d months', 'manageentities'), self::UNBILLED_ALERT_MONTHS),
-        ], ';');
+        ], ';', '"', '');
 
         // Neutralize CSV formula injection: a spreadsheet interprets a cell starting with
         // =, +, -, @, TAB or CR as a formula. Prefix such user-controlled values with an
@@ -775,7 +775,7 @@ class DirectHelpdesk extends CommonDBTM
                 // cannot sort dd/mm/yyyy.
                 !empty($row['oldest_raw']) ? substr((string) $row['oldest_raw'], 0, 10) : '',
                 $row['is_stale'] ? '1' : '0',
-            ], ';');
+            ], ';', '"', '');
         }
 
         fputcsv($out, [
@@ -785,7 +785,7 @@ class DirectHelpdesk extends CommonDBTM
             (string) ($data['is_day_mode'] ? $data['total_days'] : $data['total_hours']),
             '',
             '',
-        ], ';');
+        ], ';', '"', '');
 
         fclose($out);
         exit;

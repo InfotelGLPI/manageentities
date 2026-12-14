@@ -216,7 +216,7 @@ class PresaleWizard
      * @param int   $limit    0 for all of them
      *
      * @return list<array{id: int, url: string, name: string, client: string, client_url: string,
-     *                    status: string, step: int, date_mod: string, total_ht: float,
+     *                    status: string, status_id: int, step: int, date_mod: string, total_ht: float,
      *                    can_win: bool, modified: bool}>
      */
     public static function getOpenProposals(array $criteria = [], int $limit = 0): array
@@ -267,6 +267,8 @@ class PresaleWizard
                 'client'     => (string) $data['client_name'],
                 'client_url' => PresaleClient::getFormURLWithID((int) $data['clients_id']),
                 'status'     => PresaleProposal::getStatuses()[(int) $data['status']] ?? '',
+                // Status filter of the list in the clients management
+                'status_id'  => (int) $data['status'],
                 'step'       => (int) $data['step'],
                 'date_mod'   => (string) $data['date_mod'],
                 'total_ht'   => (float) $data['total_ht'],

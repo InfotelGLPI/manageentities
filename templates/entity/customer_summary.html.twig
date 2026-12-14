@@ -89,54 +89,8 @@
 
     <div class="card-footer">
         <div class="row g-3">
-            {# Ongoing contracts: red below the threshold of days left, or without any;
-             # hidden on the simplified interface when every ongoing period is a fixed-price one #}
-            {% if not contract.hidden %}
-            <div class="col-12 col-md">
-                <div class="card card-sm border-{{ contract.color }} border-2 h-100">
-                    <div class="card-body">
-                        <div class="text-muted small"><i class="ti ti-file-contract me-1"></i>{{ __('Ongoing contract', 'manageentities') }}</div>
-                        {% if contract.count > 0 %}
-                            <div class="h2 mb-0 text-{{ contract.color }}">
-                                {{ contract.remaining|formatted_number }}
-                                <span class="fs-5">{{ contract.is_day ? __('days left', 'manageentities') : __('hours left', 'manageentities') }}</span>
-                            </div>
-                            {% if contract.remaining <= 0 %}
-                                <div class="text-red small"><i class="ti ti-alert-triangle me-1"></i>{{ __('Credit used up', 'manageentities') }}</div>
-                            {% elseif contract.remaining < low_remaining %}
-                                <div class="text-red small"><i class="ti ti-alert-triangle me-1"></i>{{ __('Credit almost used up', 'manageentities') }}</div>
-                            {% endif %}
-                        {% else %}
-                            <div class="h3 mb-0 text-red">{{ __('No ongoing contract', 'manageentities') }}</div>
-                        {% endif %}
-                    </div>
-                </div>
-            </div>
-            {% endif %}
-
-            {# Subscription: red once expired #}
-            {% if subscription is not null %}
-                <div class="col-12 col-md">
-                    <div class="card card-sm border-{{ subscription.color }} border-2 h-100">
-                        <div class="card-body">
-                            <div class="text-muted small"><i class="ti ti-certificate me-1"></i>{{ _n('Publisher subscription', 'Publisher subscriptions', 1, 'manageentities') }}</div>
-                            {% if subscription.exists %}
-                                <div class="h3 mb-0 text-{{ subscription.color }}">
-                                    {{ subscription.level ?: __('Active', 'manageentities') }}
-                                </div>
-                                {% if subscription.end_date %}
-                                    <div class="small {{ subscription.color == 'red' ? 'text-red' : 'text-muted' }}">
-                                        {% if subscription.color == 'red' %}<i class="ti ti-alert-triangle me-1"></i>{{ __('Expired on', 'manageentities') }}{% else %}{{ __('Until', 'manageentities') }}{% endif %}
-                                        {{ subscription.end_date|formatted_date }}
-                                    </div>
-                                {% endif %}
-                            {% else %}
-                                <div class="h3 mb-0 text-red">{{ __('No subscription', 'manageentities') }}</div>
-                            {% endif %}
-                        </div>
-                    </div>
-                </div>
-            {% endif %}
+            {# Ongoing contract and publisher subscription, shown alone too (CustomerSummary::showContractBadges()) #}
+            {{ include('@manageentities/entity/customer_contract_badge_cols.html.twig') }}
 
             {# Unbilled interventions, in man-days: red beyond the threshold of hours #}
             <div class="col-12 col-md">

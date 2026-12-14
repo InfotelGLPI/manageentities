@@ -129,7 +129,6 @@ class CustomerSummary
         }
         $config        = Config::getInstance();
         $hours_per_day = (int) ($config->fields['hourbyday'] ?? 0);
-        $is_day        = (int) $config->fields['hourorday'] === Config::DAY;
 
         $logos = [];
         foreach ((new EntityLogo())->find(['entities_id' => $entities_id]) as $logo) {
@@ -140,19 +139,53 @@ class CustomerSummary
         $contacts = (new Contact())->buildContactsForTemplate([$entities_id], $CFG_GLPI['root_doc']);
         usort($contacts, static fn(array $a, array $b): int => (int) $b['is_default'] <=> (int) $a['is_default']);
 
-        $remaining   = self::getOngoingContractsRemaining($entities_id);
+        $unbilled = self::getUnbilled($entities_id);
+
+        TemplateRenderer::getInstance()->display('@manageentities/entity/customer_summary.html.twig', self::getContractBadges($entities_id) + [
+            'entity'      => $entity->fields,
+            'logo'        => $logos[0] ?? '',
+            'contact'     => $contacts[0] ?? null,
+            'unbilled'    => [
+                'count'    => $unbilled['count'],
+                'man_days' => self::toManDays($unbilled['seconds'], $hours_per_day),
+                'color'    => self::getUnbilledColor($unbilled['seconds']),
+            ],
+            // Last generated DAT / DEX, empty without any or without the right
+            'documents'   => GeneratedDocument::getBadges($entities_id),
+            'alert_hours' => self::UNBILLED_ALERT_HOURS,
+        ]);
+    }
+
+    /**
+     * The "Ongoing contract" and "Publisher subscription" badges of the summary card alone,
+     * for the other plugins showing the contract of the customer (the contract information
+     * field of Metademands)
+     */
+    public static function showContractBadges(int $entities_id): void
+    {
+        TemplateRenderer::getInstance()->display(
+            '@manageentities/entity/customer_contract_badges.html.twig',
+            self::getContractBadges($entities_id),
+        );
+    }
+
+    /**
+     * Data of the "Ongoing contract" and "Publisher subscription" badges
+     *
+     * @return array{contract: array{count: int, remaining: float, is_day: bool, color: string, hidden: bool}, subscription: array{exists: bool, end_date: ?string, level: string, color: string}|null, low_remaining: float}
+     */
+    private static function getContractBadges(int $entities_id): array
+    {
+        $config       = Config::getInstance();
+        $remaining    = self::getOngoingContractsRemaining($entities_id);
         $subscription = Config::useEditorSubscriptions() ? EditorSubscription::getForEntity($entities_id) : [];
         $end_date     = $subscription === [] ? null : (string) ($subscription['end_date'] ?? '');
-        $unbilled     = self::getUnbilled($entities_id);
 
-        TemplateRenderer::getInstance()->display('@manageentities/entity/customer_summary.html.twig', [
-            'entity'   => $entity->fields,
-            'logo'     => $logos[0] ?? '',
-            'contact'  => $contacts[0] ?? null,
+        return [
             'contract' => [
                 'count'     => $remaining['count'],
                 'remaining' => $remaining['remaining'],
-                'is_day'    => $is_day,
+                'is_day'    => (int) $config->fields['hourorday'] === Config::DAY,
                 'color'     => self::getContractColor($remaining['count'] > 0 ? $remaining['remaining'] : null),
                 'hidden'    => $remaining['only_forfait'],
             ],
@@ -164,16 +197,8 @@ class CustomerSummary
                     : '',
                 'color'    => self::getSubscriptionColor($end_date, date('Y-m-d')),
             ] : null,
-            'unbilled' => [
-                'count'    => $unbilled['count'],
-                'man_days' => self::toManDays($unbilled['seconds'], $hours_per_day),
-                'color'    => self::getUnbilledColor($unbilled['seconds']),
-            ],
-            // Last generated DAT / DEX, empty without any or without the right
-            'documents'     => GeneratedDocument::getBadges($entities_id),
-            'alert_hours'   => self::UNBILLED_ALERT_HOURS,
             'low_remaining' => self::LOW_REMAINING_DAYS,
-        ]);
+        ];
     }
 
     /**
