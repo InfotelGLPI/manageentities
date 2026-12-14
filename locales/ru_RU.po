@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: GLPI - Manageentities plugin\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-25 12:56+0000\n"
+"POT-Creation-Date: 2026-12-14 08:54+0000\n"
 "PO-Revision-Date: 2020-11-02 16:08+0000\n"
 "Last-Translator: Kim Timur, 2025\n"
 "Language-Team: Russian (Russia) (https://app.transifex.com/infotelGLPI/teams/"
@@ -48,9 +48,14 @@ msgstr[1] ""
 msgstr[2] ""
 msgstr[3] ""
 
-#: src/PresaleWizard.php:1715
+#: src/PresaleWizard.php:1717
 #, php-format
 msgid "%1$s, line %2$d: %3$s"
+msgstr ""
+
+#: ⁨standard input⁩:56
+#, php-format
+msgid "%1$s: %2$s"
 msgstr ""
 
 #: src/PresaleAnnexTypeTransfer.php:231
@@ -63,7 +68,7 @@ msgstr ""
 msgid "%1$s: subscription level \"%2$s\" unknown here, imported without level."
 msgstr ""
 
-#: src/PresaleWizard.php:1735
+#: src/PresaleWizard.php:1737
 #, php-format
 msgid "%1$s: the priced lines total %2$s days, the estimate %3$s days"
 msgstr ""
@@ -105,7 +110,7 @@ msgstr ""
 msgid "%d expired publisher subscriptions notified"
 msgstr ""
 
-#: ⁨standard input⁩:151
+#: ⁨standard input⁩:105
 #, php-format
 msgid "%d intervention"
 msgid_plural "%d interventions"
@@ -137,7 +142,7 @@ msgstr[3] ""
 msgid "%s (archived)"
 msgstr ""
 
-#: src/PresaleWizard.php:2365 src/PresaleAnnexTypeTransfer.php:248
+#: src/PresaleWizard.php:2367 src/PresaleAnnexTypeTransfer.php:248
 #, php-format
 msgid "%s (copy)"
 msgstr ""
@@ -148,7 +153,7 @@ msgid "%s client(s) able to open tickets"
 msgstr ""
 
 #: src/DexWizard.php:713 src/DexWizard.php:718 src/DexWizard.php:722
-#: src/DexWizard.php:726 src/PresaleWizard.php:1016 src/DatWizard.php:710
+#: src/DexWizard.php:726 src/PresaleWizard.php:1018 src/DatWizard.php:710
 #: src/DatWizard.php:715 src/DatWizard.php:719 src/DatWizard.php:723
 #, php-format
 msgid "%s is mandatory"
@@ -159,12 +164,12 @@ msgstr ""
 msgid "%s open ticket(s)"
 msgstr ""
 
-#: src/PresaleWizard.php:1602
+#: src/PresaleWizard.php:1604
 #, php-format
 msgid "%s € excl. VAT per subscription per month"
 msgstr ""
 
-#: src/PresaleWizard.php:1707
+#: src/PresaleWizard.php:1709
 #, php-format
 msgid "%s: at least one line is required"
 msgstr ""
@@ -189,7 +194,7 @@ msgstr ""
 msgid "%s: template deleted."
 msgstr ""
 
-#: src/PresaleWizard.php:1686
+#: src/PresaleWizard.php:1688
 #, php-format
 msgid "%s: the VAT rate must be between 0 and 100"
 msgstr ""
@@ -280,7 +285,7 @@ msgstr ""
 msgid "Accomplished tasks informations"
 msgstr "Информация о выполненных задачах"
 
-#: ⁨standard input⁩:110 ⁨standard input⁩:125
+#: ⁨standard input⁩:110 ⁨standard input⁩:69
 msgid "Active"
 msgstr ""
 
@@ -400,7 +405,7 @@ msgstr "Затронутый в"
 msgid "Age (days)"
 msgstr ""
 
-#: ⁨standard input⁩:46 ⁨standard input⁩:47
+#: ⁨standard input⁩:56 ⁨standard input⁩:46 ⁨standard input⁩:47
 msgid "All"
 msgstr ""
 
@@ -420,7 +425,7 @@ msgstr "Все поля заполнены некорректно."
 msgid "All reports"
 msgstr "Все отчеты"
 
-#: src/Entity.php:796
+#: src/Entity.php:807
 msgid "All the clients"
 msgstr ""
 
@@ -628,7 +633,7 @@ msgstr "Связанный тикет"
 msgid "Assumptions, risks, what the estimate does not cover..."
 msgstr ""
 
-#: src/PresaleWizard.php:1156
+#: src/PresaleWizard.php:1158
 msgid "At least one contact is required."
 msgstr ""
 
@@ -752,7 +757,7 @@ msgid ""
 "are filled in below, and can be changed."
 msgstr ""
 
-#: src/PresaleWizard.php:2079
+#: src/PresaleWizard.php:2081
 msgid ""
 "Choose a project manager declared in the configuration (step 2) to request "
 "the estimate."
@@ -766,11 +771,11 @@ msgstr ""
 msgid "Choose the JSON file to import."
 msgstr ""
 
-#: src/PresaleWizard.php:1568
+#: src/PresaleWizard.php:1570
 msgid "Choose the annex model to add."
 msgstr ""
 
-#: src/PresaleWizard.php:1364
+#: src/PresaleWizard.php:1366
 msgid "Choose the recipient of the proposal."
 msgstr ""
 
@@ -790,7 +795,7 @@ msgid "Clear the key"
 msgstr ""
 
 #: src/Dashboard.php:263 src/Dashboard.php:331 src/Dashboard.php:386
-#: src/DexWizard.php:713 src/Entity.php:1144 src/Followup.php:745
+#: src/DexWizard.php:713 src/Entity.php:1155 src/Followup.php:745
 #: src/Followup.php:979 src/DirectHelpdesk.php:746 src/Monthly.php:425
 #: src/DatWizard.php:710 ⁨standard input⁩:48 ⁨standard input⁩:46 ⁨standard input⁩:64
 #: ⁨standard input⁩:53 ⁨standard input⁩:82 ⁨standard input⁩:120 ⁨standard input⁩:165
@@ -852,7 +857,7 @@ msgid "Closed contract period state"
 msgstr ""
 
 #: src/PresaleConversion.php:228 src/SubscriptionLevel.php:72
-#: ⁨standard input⁩:162 ⁨standard input⁩:122 ⁨standard input⁩:99 ⁨standard input⁩:191
+#: ⁨standard input⁩:164 ⁨standard input⁩:122 ⁨standard input⁩:99 ⁨standard input⁩:191
 msgid "Cloud"
 msgstr ""
 
@@ -926,7 +931,7 @@ msgstr[1] "Компании"
 msgstr[2] "Компаний"
 msgstr[3] "Компаний"
 
-#: src/PresaleWizard.php:1010 ⁨standard input⁩:100 ⁨standard input⁩:215
+#: src/PresaleWizard.php:1012 ⁨standard input⁩:100 ⁨standard input⁩:215
 #: ⁨standard input⁩:73
 msgid "Company name"
 msgstr ""
@@ -969,12 +974,12 @@ msgstr[1] ""
 msgstr[2] ""
 msgstr[3] ""
 
-#: src/PresaleWizard.php:1167
+#: src/PresaleWizard.php:1169
 #, php-format
 msgid "Contact #%d: invalid email address"
 msgstr ""
 
-#: src/PresaleWizard.php:1161
+#: src/PresaleWizard.php:1163
 #, php-format
 msgid "Contact #%d: the last name is mandatory"
 msgstr ""
@@ -993,7 +998,7 @@ msgstr ""
 
 #: src/WizardController.php:2145 src/WizardController.php:2162
 #: ⁨standard input⁩:55 ⁨standard input⁩:46 ⁨standard input⁩:98 ⁨standard input⁩:40
-#: ⁨standard input⁩:48 ⁨standard input⁩:204
+#: ⁨standard input⁩:48 ⁨standard input⁩:206
 msgid "Contract"
 msgid_plural "Contracts"
 msgstr[0] ""
@@ -1041,15 +1046,15 @@ msgstr ""
 
 #: src/NotificationTargetContract.php:103
 #: src/NotificationTargetContract.php:113
-#: src/NotificationTargetContract.php:169 ⁨standard input⁩:70 ⁨standard input⁩:189
+#: src/NotificationTargetContract.php:169 ⁨standard input⁩:72 ⁨standard input⁩:191
 msgid "Contracts running out of remaining days"
 msgstr ""
 
-#: src/Entity.php:147 src/Entity.php:413 ⁨standard input⁩:32
+#: src/Entity.php:147 src/Entity.php:424 ⁨standard input⁩:32
 msgid "Contracts status overview"
 msgstr ""
 
-#: src/Entity.php:327
+#: src/Entity.php:338
 msgid "Contractual follow-up"
 msgstr ""
 
@@ -1103,7 +1108,7 @@ msgstr ""
 msgid "Create the DEX"
 msgstr ""
 
-#: ⁨standard input⁩:82 ⁨standard input⁩:119
+#: ⁨standard input⁩:82 ⁨standard input⁩:121
 msgid "Create the customer"
 msgstr ""
 
@@ -1124,7 +1129,7 @@ msgstr "Создано"
 msgid "Creation date"
 msgstr ""
 
-#: ⁨standard input⁩:107
+#: ⁨standard input⁩:51
 msgid "Credit almost used up"
 msgstr ""
 
@@ -1132,7 +1137,7 @@ msgstr ""
 msgid "Credit remaining"
 msgstr "Остаток кредита"
 
-#: ⁨standard input⁩:105
+#: ⁨standard input⁩:49
 msgid "Credit used up"
 msgstr ""
 
@@ -1243,7 +1248,7 @@ msgstr ""
 msgid "Daily schedule"
 msgstr "Ежедневное расписание"
 
-#: src/Entity.php:136 src/Entity.php:371 ⁨standard input⁩:40
+#: src/Entity.php:136 src/Entity.php:382 ⁨standard input⁩:40
 msgid "Data administrative"
 msgstr "Административные данные"
 
@@ -1269,7 +1274,7 @@ msgstr "Дата"
 msgid "Date of renewal"
 msgstr "Дата обновления"
 
-#: src/Entity.php:1145 src/Gantt.php:325 src/Followup.php:881
+#: src/Entity.php:1156 src/Gantt.php:325 src/Followup.php:881
 #: ⁨standard input⁩:136 ⁨standard input⁩:53
 msgid "Date of signature"
 msgstr "Дата подписания"
@@ -1565,7 +1570,7 @@ msgstr ""
 msgid "Edit in the wizard"
 msgstr ""
 
-#: src/PresaleConversion.php:228 ⁨standard input⁩:164 ⁨standard input⁩:124
+#: src/PresaleConversion.php:228 ⁨standard input⁩:166 ⁨standard input⁩:124
 msgid "Editor"
 msgstr ""
 
@@ -1603,7 +1608,7 @@ msgstr ""
 #: src/EditorSubscription.php:187 ⁨standard input⁩:99 ⁨standard input⁩:33
 #: ⁨standard input⁩:41 ⁨standard input⁩:69 ⁨standard input⁩:142 ⁨standard input⁩:195
 #: ⁨standard input⁩:75 ⁨standard input⁩:80 ⁨standard input⁩:50 ⁨standard input⁩:120
-#: ⁨standard input⁩:40 ⁨standard input⁩:65 ⁨standard input⁩:151 ⁨standard input⁩:64
+#: ⁨standard input⁩:40 ⁨standard input⁩:65 ⁨standard input⁩:153 ⁨standard input⁩:64
 #: ⁨standard input⁩:106
 msgid "End date"
 msgstr ""
@@ -1621,7 +1626,7 @@ msgstr ""
 msgid "End date must be after the begin date !"
 msgstr "Дата окончания должна быть позже даты начала!"
 
-#: setup.php:273 src/TaskCategory.php:129 src/Preference.php:201
+#: setup.php:275 src/TaskCategory.php:129 src/Preference.php:201
 #: src/Profile.php:51 src/Profile.php:102 src/GenerateCRI.php:947
 #: front/generatecri.form.php:132 front/config.form.php:88
 #: front/generatecri.php:36 front/generatecri.php:39 front/generatecri.php:41
@@ -1660,7 +1665,7 @@ msgstr ""
 #: ⁨standard input⁩:50 ⁨standard input⁩:58 ⁨standard input⁩:68 ⁨standard input⁩:38
 #: ⁨standard input⁩:247 ⁨standard input⁩:70 ⁨standard input⁩:48 ⁨standard input⁩:40
 #: ⁨standard input⁩:45 ⁨standard input⁩:37 ⁨standard input⁩:43 ⁨standard input⁩:94
-#: ⁨standard input⁩:95 ⁨standard input⁩:147 ⁨standard input⁩:203 ⁨standard input⁩:60
+#: ⁨standard input⁩:95 ⁨standard input⁩:149 ⁨standard input⁩:205 ⁨standard input⁩:60
 #: ⁨standard input⁩:99
 msgid "Entity"
 msgid_plural "Entities"
@@ -1726,11 +1731,11 @@ msgid ""
 "annex template). Not used by the subscription annexes."
 msgstr ""
 
-#: src/PresaleProposal.php:92 ⁨standard input⁩:64
+#: src/PresaleProposal.php:92 ⁨standard input⁩:84
 msgid "Estimate requested"
 msgstr ""
 
-#: src/PresaleProposal.php:93 ⁨standard input⁩:66
+#: src/PresaleProposal.php:93 ⁨standard input⁩:86
 msgid "Estimate validated"
 msgstr ""
 
@@ -1771,7 +1776,7 @@ msgstr ""
 msgid "Expired"
 msgstr ""
 
-#: ⁨standard input⁩:129
+#: ⁨standard input⁩:73
 msgid "Expired on"
 msgstr ""
 
@@ -1785,7 +1790,7 @@ msgstr ""
 msgid "Expired subscriptions"
 msgstr ""
 
-#: ⁨standard input⁩:69 ⁨standard input⁩:136
+#: ⁨standard input⁩:71 ⁨standard input⁩:138
 msgid "Expired subscriptions to renew"
 msgstr ""
 
@@ -1885,7 +1890,7 @@ msgid ""
 "applied to the contract when all periods are closed."
 msgstr ""
 
-#: src/Entity.php:133 src/Entity.php:330 src/Followup.php:48 ⁨standard input⁩:42
+#: src/Entity.php:133 src/Entity.php:341 src/Followup.php:48 ⁨standard input⁩:42
 msgid "General follow-up"
 msgstr "Общий мониторинг"
 
@@ -1923,7 +1928,7 @@ msgstr ""
 msgid "Generated from the clients management portal"
 msgstr ""
 
-#: ⁨standard input⁩:171
+#: ⁨standard input⁩:125
 msgid "Generated on"
 msgstr ""
 
@@ -2111,7 +2116,7 @@ msgstr[3] "Типов вмешательстваов"
 msgid "Intervention with contract"
 msgstr "Вмешательство с контрактом"
 
-#: src/Entity.php:149 src/Entity.php:463 src/ContractDay.php:57
+#: src/Entity.php:149 src/Entity.php:474 src/ContractDay.php:57
 msgid "Interventions reports"
 msgstr "Отчеты о вмешательствах"
 
@@ -2119,16 +2124,16 @@ msgstr "Отчеты о вмешательствах"
 msgid "Interventions with old contract"
 msgstr "Вмешательства с устаревшими контрактами"
 
-#: src/PresaleWizard.php:1361
+#: src/PresaleWizard.php:1363
 msgid "Invalid date of the contract."
 msgstr ""
 
-#: src/WizardController.php:247 src/PresaleWizard.php:1023
-#: src/PresaleWizard.php:1301 front/entity.form.php:80
+#: src/WizardController.php:247 src/PresaleWizard.php:1025
+#: src/PresaleWizard.php:1303 front/entity.form.php:80
 msgid "Invalid email address"
 msgstr ""
 
-#: src/PresaleWizard.php:1020
+#: src/PresaleWizard.php:1022
 msgid "Invalid postal code"
 msgstr ""
 
@@ -2220,7 +2225,7 @@ msgstr ""
 msgid "Last synchronization"
 msgstr ""
 
-#: ⁨standard input⁩:52 ⁨standard input⁩:105
+#: ⁨standard input⁩:72 ⁨standard input⁩:107
 msgid "Last update"
 msgstr ""
 
@@ -2330,7 +2335,7 @@ msgstr "Логотип %d"
 msgid "Logo (format JPG or JPEG)"
 msgstr "Логотип (формат JPG или JPEG)"
 
-#: src/PresaleWizard.php:1097
+#: src/PresaleWizard.php:1099
 #, php-format
 msgid "Logo of %s"
 msgstr ""
@@ -2471,11 +2476,11 @@ msgstr ""
 msgid "Models of the sections by operating system"
 msgstr ""
 
-#: ⁨standard input⁩:74 ⁨standard input⁩:172
+#: ⁨standard input⁩:94 ⁨standard input⁩:172
 msgid "Modified since the last generation"
 msgstr ""
 
-#: src/Entity.php:134 src/Entity.php:348 src/Monthly.php:53 ⁨standard input⁩:34
+#: src/Entity.php:134 src/Entity.php:359 src/Monthly.php:53 ⁨standard input⁩:34
 #: ⁨standard input⁩:42
 msgid "Monthly follow-up"
 msgstr "Ежемесячный мониторинг"
@@ -2496,7 +2501,7 @@ msgstr ""
 msgid "Months"
 msgstr ""
 
-#: ⁨standard input⁩:153
+#: ⁨standard input⁩:107
 #, php-format
 msgid "More than %d hours"
 msgstr ""
@@ -2522,8 +2527,8 @@ msgstr "Управление движением"
 msgid "Moving report"
 msgstr ""
 
-#: ⁨standard input⁩:47 ⁨standard input⁩:118 ⁨standard input⁩:77 ⁨standard input⁩:134
-#: ⁨standard input⁩:55 ⁨standard input⁩:65 ⁨standard input⁩:45 ⁨standard input⁩:102
+#: ⁨standard input⁩:67 ⁨standard input⁩:118 ⁨standard input⁩:77 ⁨standard input⁩:134
+#: ⁨standard input⁩:55 ⁨standard input⁩:65 ⁨standard input⁩:45 ⁨standard input⁩:104
 #: ⁨standard input⁩:59 ⁨standard input⁩:44 ⁨standard input⁩:41 ⁨standard input⁩:57
 #: ⁨standard input⁩:222 ⁨standard input⁩:309
 msgid "Name"
@@ -2566,7 +2571,7 @@ msgid "New intervention"
 msgstr "Новое вмешательство"
 
 #: ⁨standard input⁩:61 ⁨standard input⁩:55 ⁨standard input⁩:150 ⁨standard input⁩:53
-#: ⁨standard input⁩:172 ⁨standard input⁩:224 ⁨standard input⁩:147
+#: ⁨standard input⁩:174 ⁨standard input⁩:226 ⁨standard input⁩:147
 msgid "New proposal"
 msgstr ""
 
@@ -2648,7 +2653,7 @@ msgstr ""
 msgid "No contract found"
 msgstr ""
 
-#: ⁨standard input⁩:197
+#: ⁨standard input⁩:199
 msgid "No contract running out of remaining days."
 msgstr ""
 
@@ -2680,7 +2685,7 @@ msgstr ""
 msgid "No expired publisher subscription."
 msgstr ""
 
-#: ⁨standard input⁩:141
+#: ⁨standard input⁩:143
 msgid "No expired subscription to renew."
 msgstr ""
 
@@ -2719,7 +2724,7 @@ msgstr ""
 msgid "No note."
 msgstr ""
 
-#: ⁨standard input⁩:110
+#: ⁨standard input⁩:54
 msgid "No ongoing contract"
 msgstr ""
 
@@ -2747,7 +2752,7 @@ msgstr ""
 msgid "No picture uploaded"
 msgstr "Изображение не загружено"
 
-#: src/PresaleWizard.php:755 ⁨standard input⁩:91
+#: src/PresaleWizard.php:757 ⁨standard input⁩:91
 msgid "No project manager"
 msgstr ""
 
@@ -2757,7 +2762,7 @@ msgid ""
 "the details below, or leave them empty."
 msgstr ""
 
-#: ⁨standard input⁩:155 ⁨standard input⁩:83
+#: ⁨standard input⁩:155 ⁨standard input⁩:85
 msgid "No proposal in progress."
 msgstr ""
 
@@ -2785,8 +2790,8 @@ msgstr ""
 msgid "No reports found"
 msgstr ""
 
-#: ⁨standard input⁩:152 ⁨standard input⁩:56 ⁨standard input⁩:98 ⁨standard input⁩:39
-#: ⁨standard input⁩:69
+#: ⁨standard input⁩:104 ⁨standard input⁩:152 ⁨standard input⁩:56 ⁨standard input⁩:98
+#: ⁨standard input⁩:39 ⁨standard input⁩:69
 msgid "No results found"
 msgstr ""
 
@@ -2808,7 +2813,7 @@ msgstr ""
 msgid "No stakeholders have been affected yet."
 msgstr "Никакие заинтересованные стороны еще не были затронуты."
 
-#: ⁨standard input⁩:134
+#: ⁨standard input⁩:78
 msgid "No subscription"
 msgstr ""
 
@@ -2919,7 +2924,7 @@ msgstr "Нечего отображать"
 msgid "Nothing to display."
 msgstr ""
 
-#: ⁨standard input⁩:205
+#: ⁨standard input⁩:207
 msgid "Number"
 msgstr ""
 
@@ -2972,11 +2977,11 @@ msgstr ""
 msgid "One command per line: the lines are kept as typed in the document."
 msgstr ""
 
-#: ⁨standard input⁩:98
+#: ⁨standard input⁩:42
 msgid "Ongoing contract"
 msgstr ""
 
-#: src/Entity.php:154 src/Entity.php:446
+#: src/Entity.php:154 src/Entity.php:457
 msgid "Ongoing tickets"
 msgstr ""
 
@@ -3096,7 +3101,7 @@ msgstr[3] ""
 msgid "Out of contract"
 msgstr "Вне контракта"
 
-#: ⁨standard input⁩:53 ⁨standard input⁩:169
+#: ⁨standard input⁩:73 ⁨standard input⁩:169
 msgid "Outcome of the proposal"
 msgstr ""
 
@@ -3158,7 +3163,7 @@ msgstr ""
 msgid "Period comment"
 msgstr ""
 
-#: src/Entity.php:469 src/ContractDay.php:60 src/ContractDay.php:62
+#: src/Entity.php:480 src/ContractDay.php:60 src/ContractDay.php:62
 #: src/Followup.php:848 src/WizardController.php:1955
 #: src/WizardController.php:2030 src/WizardController.php:2147
 #: src/WizardController.php:2164 src/Config.php:292 ⁨standard input⁩:52
@@ -3331,7 +3336,7 @@ msgstr "Предопределенная информация о задачах"
 
 #: src/Dashboard.php:191 src/Dashboard.php:333 src/Dashboard.php:388
 #: src/Dashboard.php:483 src/NotificationTargetContract.php:121
-#: src/NotificationTargetContract.php:156 ⁨standard input⁩:207
+#: src/NotificationTargetContract.php:156 ⁨standard input⁩:209
 msgid "Prestation"
 msgstr "Предоставление"
 
@@ -3383,7 +3388,7 @@ msgstr ""
 msgid "Production"
 msgstr "Производство"
 
-#: ⁨standard input⁩:50 ⁨standard input⁩:57
+#: ⁨standard input⁩:70 ⁨standard input⁩:57
 msgid "Progress"
 msgstr ""
 
@@ -3418,22 +3423,26 @@ msgstr ""
 msgid "Proposal won"
 msgstr ""
 
-#: src/Entity.php:142 src/Entity.php:245 src/Entity.php:388 ⁨standard input⁩:100
+#: src/Entity.php:142 src/Entity.php:246 src/Entity.php:399 ⁨standard input⁩:100
 #: ⁨standard input⁩:147 ⁨standard input⁩:47
 msgid "Proposals in progress"
 msgstr ""
 
-#: src/Entity.php:259
+#: src/Entity.php:270
 msgid "Proposals lost"
 msgstr ""
 
-#: src/Entity.php:252
+#: src/Entity.php:254
+msgid "Proposals to send"
+msgstr ""
+
+#: src/Entity.php:263
 msgid "Proposals won"
 msgstr ""
 
 #: src/PresaleClient.php:51 src/PresaleProposal.php:169
-#: src/NotificationTargetPresaleProposal.php:134 ⁨standard input⁩:48
-#: ⁨standard input⁩:79 ⁨standard input⁩:98 ⁨standard input⁩:59 ⁨standard input⁩:103
+#: src/NotificationTargetPresaleProposal.php:134 ⁨standard input⁩:68
+#: ⁨standard input⁩:79 ⁨standard input⁩:98 ⁨standard input⁩:59 ⁨standard input⁩:105
 msgid "Prospect"
 msgid_plural "Prospects"
 msgstr[0] ""
@@ -3464,11 +3473,11 @@ msgstr ""
 msgid "Publisher customer account ID"
 msgstr ""
 
-#: src/Entity.php:146 src/Entity.php:355 src/Entity.php:404
+#: src/Entity.php:146 src/Entity.php:366 src/Entity.php:415
 #: src/NotificationTargetPresaleProposal.php:141 src/EditorSubscription.php:55
 #: front/editorsubscription.form.php:111 ⁨standard input⁩:43 ⁨standard input⁩:42
 #: ⁨standard input⁩:223 ⁨standard input⁩:102 ⁨standard input⁩:83 ⁨standard input⁩:39
-#: ⁨standard input⁩:122
+#: ⁨standard input⁩:66
 msgid "Publisher subscription"
 msgid_plural "Publisher subscriptions"
 msgstr[0] ""
@@ -3552,11 +3561,11 @@ msgstr ""
 #: src/NotificationTargetEditorSubscription.php:106
 #: src/NotificationTargetEditorSubscription.php:143
 #: src/EditorSubscription.php:179 ⁨standard input⁩:72 ⁨standard input⁩:34
-#: ⁨standard input⁩:148 ⁨standard input⁩:101
+#: ⁨standard input⁩:150 ⁨standard input⁩:101
 msgid "Referenced name at the publisher"
 msgstr ""
 
-#: src/Entity.php:151 src/Entity.php:485
+#: src/Entity.php:151 src/Entity.php:496
 msgid "References"
 msgstr "Ссылки"
 
@@ -3584,7 +3593,7 @@ msgstr ""
 msgid "Remaining"
 msgstr ""
 
-#: ⁨standard input⁩:42 ⁨standard input⁩:208 ⁨standard input⁩:63
+#: ⁨standard input⁩:42 ⁨standard input⁩:210 ⁨standard input⁩:63
 msgid "Remaining days"
 msgstr ""
 
@@ -3675,7 +3684,7 @@ msgstr ""
 msgid "Retain at least one annex before generating the proposal."
 msgstr ""
 
-#: src/PresaleWizard.php:1764 src/PresaleWizard.php:2055
+#: src/PresaleWizard.php:1766 src/PresaleWizard.php:2057
 msgid "Retain at least one annex."
 msgstr ""
 
@@ -3712,7 +3721,7 @@ msgstr ""
 msgid "SSO technology"
 msgstr ""
 
-#: src/Entity.php:1148 src/PresaleUser.php:96 src/PresaleProposal.php:200
+#: src/Entity.php:1159 src/PresaleUser.php:96 src/PresaleProposal.php:200
 #: src/NotificationTargetPresaleProposal.php:66
 #: src/NotificationTargetPresaleProposal.php:139 ⁨standard input⁩:116
 #: ⁨standard input⁩:48 ⁨standard input⁩:62
@@ -3758,7 +3767,7 @@ msgstr ""
 msgid "Scripts to watch"
 msgstr ""
 
-#: ⁨standard input⁩:47 ⁨standard input⁩:50 ⁨standard input⁩:127
+#: ⁨standard input⁩:53 ⁨standard input⁩:47 ⁨standard input⁩:50 ⁨standard input⁩:127
 msgid "Search"
 msgstr ""
 
@@ -3926,7 +3935,7 @@ msgstr ""
 #: src/NotificationTargetEditorSubscription.php:146
 #: src/EditorSubscription.php:186 ⁨standard input⁩:93 ⁨standard input⁩:40
 #: ⁨standard input⁩:193 ⁨standard input⁩:111 ⁨standard input⁩:39 ⁨standard input⁩:75
-#: ⁨standard input⁩:206 ⁨standard input⁩:105
+#: ⁨standard input⁩:208 ⁨standard input⁩:105
 msgid "Start date"
 msgstr ""
 
@@ -3959,8 +3968,9 @@ msgstr ""
 msgid "State of ticket created"
 msgstr "Состояние созданного тикета"
 
-#: ⁨standard input⁩:49 ⁨standard input⁩:42 ⁨standard input⁩:248 ⁨standard input⁩:81
-#: ⁨standard input⁩:89 ⁨standard input⁩:88 ⁨standard input⁩:62
+#: ⁨standard input⁩:55 ⁨standard input⁩:56 ⁨standard input⁩:69 ⁨standard input⁩:42
+#: ⁨standard input⁩:248 ⁨standard input⁩:81 ⁨standard input⁩:89 ⁨standard input⁩:88
+#: ⁨standard input⁩:62
 msgid "Status"
 msgstr ""
 
@@ -3992,7 +4002,7 @@ msgstr ""
 #: src/NotificationTargetEditorSubscription.php:145
 #: src/EditorSubscription.php:182 src/EditorSubscription.php:808
 #: src/EditorSubscription.php:863 src/SubscriptionLevel.php:48
-#: ⁨standard input⁩:78 ⁨standard input⁩:90 ⁨standard input⁩:150 ⁨standard input⁩:104
+#: ⁨standard input⁩:78 ⁨standard input⁩:90 ⁨standard input⁩:152 ⁨standard input⁩:104
 msgid "Subscription level"
 msgid_plural "Subscription levels"
 msgstr[0] ""
@@ -4036,7 +4046,7 @@ msgstr ""
 msgid "Suggested queries"
 msgstr ""
 
-#: src/DexWizard.php:75 src/Entity.php:316 src/DatWizard.php:79
+#: src/DexWizard.php:75 src/Entity.php:327 src/DatWizard.php:79
 #: ⁨standard input⁩:106 ⁨standard input⁩:120 ⁨standard input⁩:56 ⁨standard input⁩:125
 msgid "Summary"
 msgstr ""
@@ -4117,7 +4127,7 @@ msgstr[3] ""
 msgid "Tech lead - click to become the main one"
 msgstr ""
 
-#: src/Entity.php:153 src/Entity.php:436 ⁨standard input⁩:39
+#: src/Entity.php:153 src/Entity.php:447 ⁨standard input⁩:39
 msgid "Tech lead by clients"
 msgstr ""
 
@@ -4234,7 +4244,7 @@ msgstr ""
 msgid "The contract period %s already exists"
 msgstr "Период контракта %s уже существует"
 
-#: ⁨standard input⁩:194
+#: ⁨standard input⁩:196
 msgid ""
 "The contracts of the alert mail: every open period has less than one "
 "remaining day, and the customer has no day left on its other contracts. To "
@@ -4322,20 +4332,20 @@ msgid ""
 "contract?"
 msgstr ""
 
-#: src/PresaleWizard.php:2117
+#: src/PresaleWizard.php:2119
 msgid "The estimate has been cancelled."
 msgstr ""
 
-#: src/PresaleWizard.php:2000
+#: src/PresaleWizard.php:2002
 msgid "The estimate has been saved."
 msgstr ""
 
-#: src/PresaleWizard.php:2093
+#: src/PresaleWizard.php:2095
 #, php-format
 msgid "The estimate is requested from %s."
 msgstr ""
 
-#: src/PresaleWizard.php:1997
+#: src/PresaleWizard.php:1999
 msgid ""
 "The estimate is validated: the sales representative can price the proposal."
 msgstr ""
@@ -4378,7 +4388,7 @@ msgid ""
 "the configuration."
 msgstr ""
 
-#: src/PresaleWizard.php:2182
+#: src/PresaleWizard.php:2184
 msgid ""
 "The generation of the proposal failed. Check the Word templates of the "
 "configuration."
@@ -4401,16 +4411,16 @@ msgstr ""
 msgid "The lines total %1$s days, the estimate %2$s days: they must be equal."
 msgstr ""
 
-#: src/PresaleWizard.php:1076 src/PresaleWizard.php:1090
-#: src/PresaleWizard.php:1107
+#: src/PresaleWizard.php:1078 src/PresaleWizard.php:1092
+#: src/PresaleWizard.php:1109
 msgid "The logo could not be uploaded."
 msgstr ""
 
-#: src/PresaleWizard.php:1083
+#: src/PresaleWizard.php:1085
 msgid "The logo must be a PNG or JPEG image."
 msgstr ""
 
-#: src/PresaleWizard.php:1079
+#: src/PresaleWizard.php:1081
 msgid "The logo must not exceed 2 MB."
 msgstr ""
 
@@ -4425,7 +4435,7 @@ msgid ""
 "in its form."
 msgstr ""
 
-#: src/PresaleWizard.php:1298
+#: src/PresaleWizard.php:1300
 msgid "The name of the sales representative is mandatory."
 msgstr ""
 
@@ -4454,19 +4464,19 @@ msgstr ""
 msgid "The price per user must be a positive number."
 msgstr ""
 
-#: src/PresaleWizard.php:2250
+#: src/PresaleWizard.php:2252
 msgid "The proposal could not be duplicated."
 msgstr ""
 
-#: src/PresaleWizard.php:2265
+#: src/PresaleWizard.php:2267
 msgid "The proposal has been deleted."
 msgstr ""
 
-#: src/PresaleWizard.php:2253
+#: src/PresaleWizard.php:2255
 msgid "The proposal has been duplicated: a new draft."
 msgstr ""
 
-#: src/PresaleWizard.php:2177
+#: src/PresaleWizard.php:2179
 msgid "The proposal has been generated."
 msgstr ""
 
@@ -4488,19 +4498,19 @@ msgid ""
 "wizard ends with this subscription."
 msgstr ""
 
-#: src/PresaleWizard.php:2240
+#: src/PresaleWizard.php:2242
 msgid "The proposal is back to draft."
 msgstr ""
 
-#: src/PresaleWizard.php:2226
+#: src/PresaleWizard.php:2228
 msgid "The proposal is lost: it is archived."
 msgstr ""
 
-#: src/PresaleWizard.php:2211
+#: src/PresaleWizard.php:2213
 msgid "The proposal is marked as sent."
 msgstr ""
 
-#: src/PresaleWizard.php:2199
+#: src/PresaleWizard.php:2201
 msgid "The proposal is won: create the customer from it."
 msgstr ""
 
@@ -4510,7 +4520,7 @@ msgid ""
 "last generated version?"
 msgstr ""
 
-#: src/PresaleWizard.php:985
+#: src/PresaleWizard.php:987
 msgid "The prospect could not be saved."
 msgstr ""
 
@@ -4570,7 +4580,7 @@ msgstr ""
 msgid "The technical architecture document has been generated."
 msgstr ""
 
-#: src/PresaleWizard.php:1357
+#: src/PresaleWizard.php:1359
 msgid "The type of contract is mandatory."
 msgstr ""
 
@@ -4578,11 +4588,11 @@ msgstr ""
 msgid "The user must hold a central profile on the customers entity."
 msgstr ""
 
-#: src/PresaleWizard.php:2150
+#: src/PresaleWizard.php:2152
 msgid "The version could not be deleted."
 msgstr ""
 
-#: src/PresaleWizard.php:2148
+#: src/PresaleWizard.php:2150
 msgid "The version has been deleted."
 msgstr ""
 
@@ -4650,7 +4660,7 @@ msgstr ""
 msgid "This proposal is won or lost: it can no longer be modified."
 msgstr ""
 
-#: src/PresaleWizard.php:1295
+#: src/PresaleWizard.php:1297
 msgid "This user is not declared for the pre-sales."
 msgstr ""
 
@@ -4739,7 +4749,7 @@ msgid "Total excl. VAT"
 msgstr ""
 
 #: src/PresaleProposal.php:216 src/NotificationTargetPresaleProposal.php:137
-#: ⁨standard input⁩:51 ⁨standard input⁩:104
+#: ⁨standard input⁩:71 ⁨standard input⁩:106
 msgid "Total excluding VAT"
 msgstr ""
 
@@ -4794,7 +4804,7 @@ msgstr "Путешествие (в днях)"
 #: src/NotificationTargetEditorSubscription.php:107
 #: src/NotificationTargetEditorSubscription.php:144
 #: src/EditorSubscription.php:181 ⁨standard input⁩:55 ⁨standard input⁩:60
-#: ⁨standard input⁩:116 ⁨standard input⁩:90 ⁨standard input⁩:149 ⁨standard input⁩:103
+#: ⁨standard input⁩:116 ⁨standard input⁩:90 ⁨standard input⁩:151 ⁨standard input⁩:103
 #: ⁨standard input⁩:226 ⁨standard input⁩:45
 msgid "Type"
 msgid_plural "Types"
@@ -4850,7 +4860,7 @@ msgstr ""
 msgid "Unbilled hours by client with an ongoing contract"
 msgstr ""
 
-#: src/Entity.php:152 src/Entity.php:339 src/Entity.php:425 ⁨standard input⁩:145
+#: src/Entity.php:152 src/Entity.php:350 src/Entity.php:436 ⁨standard input⁩:99
 msgid "Unbilled interventions"
 msgstr ""
 
@@ -4870,19 +4880,19 @@ msgstr ""
 msgid "Unknown action"
 msgstr ""
 
-#: src/PresaleWizard.php:1675 src/PresaleWizard.php:2028
+#: src/PresaleWizard.php:1677 src/PresaleWizard.php:2030
 msgid "Unknown annex model"
 msgstr ""
 
-#: src/PresaleClient.php:377 src/PresaleWizard.php:940
+#: src/PresaleClient.php:377 src/PresaleWizard.php:942
 msgid "Unknown customer"
 msgstr ""
 
-#: src/PresaleWizard.php:947
+#: src/PresaleWizard.php:949
 msgid "Unknown origin"
 msgstr ""
 
-#: src/PresaleWizard.php:935
+#: src/PresaleWizard.php:937
 msgid "Unknown prospect"
 msgstr ""
 
@@ -4894,7 +4904,7 @@ msgstr ""
 msgid "Unplanned interventions"
 msgstr ""
 
-#: ⁨standard input⁩:129
+#: ⁨standard input⁩:73
 msgid "Until"
 msgstr ""
 
@@ -4948,7 +4958,7 @@ msgid ""
 "documentation of the plugin."
 msgstr ""
 
-#: src/PresaleWizard.php:2165
+#: src/PresaleWizard.php:2167
 #, php-format
 msgid ""
 "Upload these Word templates in the configuration (Pre-sales tab) first: %s."
@@ -5132,7 +5142,7 @@ msgstr ""
 msgid "Won and lost proposals"
 msgstr ""
 
-#: ⁨standard input⁩:94
+#: ⁨standard input⁩:96
 msgid "Won, customer to create"
 msgstr ""
 
@@ -5168,7 +5178,7 @@ msgstr ""
 msgid "Wording of the activities"
 msgstr "Формулировка действий"
 
-#: src/CriPDF.php:471 src/Entity.php:1143
+#: src/CriPDF.php:471 src/Entity.php:1154
 msgid "Year"
 msgstr "Год"
 
@@ -5208,7 +5218,7 @@ msgstr[3] ""
 msgid "days"
 msgstr ""
 
-#: ⁨standard input⁩:102
+#: ⁨standard input⁩:46
 msgid "days left"
 msgstr ""
 
@@ -5228,7 +5238,7 @@ msgstr ""
 msgid "hours"
 msgstr ""
 
-#: ⁨standard input⁩:102
+#: ⁨standard input⁩:46
 msgid "hours left"
 msgstr ""
 
@@ -5236,7 +5246,7 @@ msgstr ""
 msgid "in"
 msgstr "в"
 
-#: ⁨standard input⁩:148
+#: ⁨standard input⁩:102
 msgid "man-days"
 msgstr ""
 
