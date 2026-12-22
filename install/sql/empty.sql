@@ -471,6 +471,7 @@ CREATE TABLE `glpi_plugin_manageentities_presaleproposals` (
    `name` varchar(255) DEFAULT NULL,
    `reference` varchar(32) DEFAULT NULL COMMENT 'set at the first generation, e.g. SOC260914',
    `status` tinyint NOT NULL DEFAULT '1' COMMENT '1=draft, 2=generated, 3=won, 4=lost (archived)',
+   `hold_status` tinyint NOT NULL DEFAULT '0' COMMENT 'on hold: status given back when resumed',
    `step` tinyint NOT NULL DEFAULT '0' COMMENT 'last validated step of the wizard',
    `sales_users_id` int unsigned NOT NULL DEFAULT '0' COMMENT 'RELATION to glpi_users (id)',
    `sales_name` varchar(255) DEFAULT NULL,

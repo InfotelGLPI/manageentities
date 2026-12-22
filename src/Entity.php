@@ -222,11 +222,12 @@ class Entity extends CommonGLPI
     }
 
     /**
-     * Badges of the tab: proposals in progress, won and lost, each one opening the list of its status
+     * Badges of the tab: proposals in progress, to send, on hold, won and lost, each one opening the list of
+     * its status
      *
      * @param array<int> $entities
      *
-     * @return list<array{label: string, count: int, color: string, icon: string, url: string}>
+     * @return list<array{label: string, count: int, color: string, icon: string, url: string, filter?: int}>
      */
     private static function getProposalBadges(array $entities): array
     {
@@ -247,6 +248,25 @@ class Entity extends CommonGLPI
                 'color' => 'blue',
                 'icon'  => 'ti ti-progress',
                 'url'   => $url('open'),
+            ],
+            [
+                // Generated, not sent to the prospect yet
+                'label'  => __('Proposals to send', 'manageentities'),
+                'count'  => $counts[PresaleProposal::STATUS_GENERATED],
+                'color'  => 'orange',
+                'icon'   => 'ti ti-send',
+                'url'    => $url(PresaleProposal::STATUS_GENERATED),
+                // Without link (a customer), the badge filters the list of the tab
+                'filter' => PresaleProposal::STATUS_GENERATED,
+            ],
+            [
+                // Paused by the prospect, counted in progress as well
+                'label'  => __('Proposals on hold', 'manageentities'),
+                'count'  => $counts[PresaleProposal::STATUS_ON_HOLD],
+                'color'  => 'yellow',
+                'icon'   => 'ti ti-player-pause',
+                'url'    => $url(PresaleProposal::STATUS_ON_HOLD),
+                'filter' => PresaleProposal::STATUS_ON_HOLD,
             ],
             [
                 'label' => __('Proposals won', 'manageentities'),

@@ -33,7 +33,9 @@
  # reached       - last step saved for this proposal (0 for a new one)
  # proposal      - fields of the proposal, null for a new one
  # client_name   - name of the prospect
- # readonly      - won or lost proposal: nothing can be saved
+ # readonly      - won, lost or on hold proposal: nothing can be saved
+ # on_hold       - proposal on hold: resumed from the banner
+ # can_resume    - the user can resume it
  # form_url      - front controller the steps post to
  # step_url      - link to a step of this proposal, the step number appended
  # home_url      - landing page of the section
@@ -75,7 +77,17 @@
         {% endfor %}
     </div>
 
-    {% if readonly %}
+    {% if on_hold %}
+        <div class="alert alert-warning d-flex align-items-center gap-2">
+            <i class="ti ti-player-pause"></i>
+            <span class="me-auto">{{ __('This proposal is on hold: resume it to modify it.', 'manageentities') }}</span>
+            {% if can_resume %}
+                <button type="submit" form="presale-action-form" name="presale_action" value="resume" class="btn btn-sm btn-outline-primary">
+                    <i class="ti ti-player-play me-1"></i>{{ __('Resume', 'manageentities') }}
+                </button>
+            {% endif %}
+        </div>
+    {% elseif readonly %}
         <div class="alert alert-info">
             <i class="ti ti-lock me-1"></i>
             {{ __('This proposal is won or lost: it can no longer be modified.', 'manageentities') }}

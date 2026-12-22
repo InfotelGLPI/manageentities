@@ -172,6 +172,9 @@
                     <i class="ti ti-alert-triangle me-1"></i>{{ __('Modified since the last generation', 'manageentities') }}
                 </span>
             {% endif %}
+            <button type="submit" form="presale-action-form" name="presale_action" value="hold" class="btn btn-outline-warning">
+                <i class="ti ti-player-pause me-1"></i>{{ __('Put on hold', 'manageentities') }}
+            </button>
             <button type="submit" form="presale-action-form" name="presale_action" value="lost" class="btn btn-outline-danger"
                     data-presale-confirm="{{ __('Archive this proposal as lost? It can be reactivated later.', 'manageentities') }}">
                 <i class="ti ti-archive me-1"></i>{{ __('Lost', 'manageentities') }}

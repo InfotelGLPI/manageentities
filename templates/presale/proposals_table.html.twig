@@ -39,9 +39,29 @@
  #}
 {% macro table(proposals, options = {}) %}
     {% import '@manageentities/presale/outcome_buttons.html.twig' as outcome %}
-    {% set options = {'action_url': '', 'can_purge': false, 'nb_steps': 0, 'show_client': true, 'show_total': false}|merge(options) %}
+    {% set options = {'action_url': '', 'can_purge': false, 'nb_steps': 0, 'show_client': true, 'show_total': false, 'searchable': false}|merge(options) %}
+    {% if options.searchable %}
+        {# Search in the rows (name, prospect, status) and status filter: public/scripts/proposals-search.js #}
+        {% set statuses = {} %}
+        {% for proposal in proposals %}
+            {% set statuses = statuses|merge({('s' ~ proposal.status_id): proposal.status}) %}
+        {% endfor %}
+        <div class="card-body border-bottom py-2 d-flex flex-wrap gap-2" data-me-proposal-search-bar>
+            <div class="input-icon flex-grow-1" style="max-width:400px">
+                <span class="input-icon-addon"><i class="ti ti-search"></i></span>
+                <input type="search" class="form-control form-control-sm" data-me-proposal-search
+                       placeholder="{{ __('Search') }}" aria-label="{{ __('Search') }}">
+            </div>
+            <select class="form-select form-select-sm w-auto" data-me-proposal-status aria-label="{{ __('Status') }}">
+                <option value="">{{ __('%1$s: %2$s')|format(__('Status'), __('All')) }}</option>
+                {% for key, label in statuses %}
+                    <option value="{{ key|slice(1) }}">{{ label }}</option>
+                {% endfor %}
+            </select>
+        </div>
+    {% endif %}
     <div class="table-responsive">
-        <table class="table table-sm table-hover card-table mb-0">
+        <table class="table table-sm table-hover card-table mb-0"{% if options.searchable %} data-me-proposal-table{% endif %}>
             <thead>
                 <tr>
                     <th>{{ __('Name') }}</th>
@@ -55,11 +75,11 @@
             </thead>
             <tbody>
             {% for proposal in proposals %}
-                <tr>
+                <tr{% if options.searchable %} data-me-proposal-row data-status="{{ proposal.status_id }}"{% endif %}>
                     <td><a href="{{ proposal.url }}">{{ proposal.name }}</a></td>
                     {% if options.show_client %}<td><a href="{{ proposal.client_url }}">{{ proposal.client }}</a></td>{% endif %}
                     <td>
-                        <span class="badge {{ proposal.is_sent ? 'bg-blue-lt' : 'bg-secondary-lt' }}">{{ proposal.status }}</span>
+                        <span class="badge {{ proposal.is_on_hold ? 'bg-yellow-lt' : (proposal.is_sent ? 'bg-blue-lt' : 'bg-secondary-lt') }}">{{ proposal.status }}</span>
                         {% if proposal.estimate_status == 1 %}
                             <a href="{{ proposal.estimate_url }}" class="badge bg-orange-lt text-decoration-none" title="{{ __('Estimate requested', 'manageentities') }}"><i class="ti ti-calculator"></i></a>
                         {% elseif proposal.estimate_status == 2 %}
@@ -75,10 +95,15 @@
                         {% endif %}
                     </td>
                     {% if options.action_url %}
-                        <td class="text-end">{{ outcome.buttons(proposal.id, options.action_url, proposal.can_win, proposal.modified, true, 'btn-sm', options.can_purge, proposal.can_send) }}</td>
+                        <td class="text-end">{{ outcome.buttons(proposal.id, options.action_url, proposal.can_win, proposal.modified, true, 'btn-sm', options.can_purge, proposal.can_send, proposal.can_hold, proposal.is_on_hold) }}</td>
                     {% endif %}
                 </tr>
             {% endfor %}
+            {% if options.searchable %}
+                <tr data-me-proposal-empty hidden>
+                    <td colspan="10" class="text-muted text-center">{{ __('No results found') }}</td>
+                </tr>
+            {% endif %}
             </tbody>
         </table>
     </div>

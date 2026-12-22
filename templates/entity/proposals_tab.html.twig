@@ -56,8 +56,10 @@
     </div>
     <div class="card-body d-flex flex-wrap gap-2 border-bottom">
         {% for badge in badges %}
-            {% set tag = badge.url ? 'a' : 'div' %}
-            <{{ tag }} {% if badge.url %}href="{{ badge.url }}" {% endif %}class="card text-center border-2 flex-shrink-0 text-decoration-none" style="min-width:110px">
+            {# No link to the list (a single customer): a badge with a status filters the list below #}
+            {% set filter = not badge.url and badge.filter is defined and proposals is not empty ? badge.filter : null %}
+            {% set tag = badge.url ? 'a' : (filter is not null ? 'button' : 'div') %}
+            <{{ tag }} {% if badge.url %}href="{{ badge.url }}" {% endif %}{% if filter is not null %}type="button" data-me-proposal-filter="{{ filter }}" {% endif %}class="card text-center border-2 flex-shrink-0 text-decoration-none" style="min-width:110px">
                 <div class="card-body p-3">
                     <div class="display-6 fw-bold text-{{ badge.color }}">{{ badge.count }}</div>
                     <div class="text-muted small mt-1"><i class="{{ badge.icon }} me-1"></i>{{ badge.label }}</div>
@@ -82,7 +84,7 @@
     {% if proposals is empty %}
         <div class="card-body text-muted">{{ __('No proposal in progress.', 'manageentities') }}</div>
     {% else %}
-        {{ proposals.table(proposals, {'action_url': action_url, 'can_purge': can_purge, 'show_total': true}) }}
+        {{ proposals.table(proposals, {'action_url': action_url, 'can_purge': can_purge, 'show_total': true, 'searchable': true}) }}
     {% endif %}
 </div>
 

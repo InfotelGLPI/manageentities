@@ -35,7 +35,10 @@
  # steps     - {number: label} of the wizard
  # last_step - last step available in this version
  # edit_url  - wizard on the first step, empty when the proposal cannot be modified
- # can_outcome - an open proposal the user can update: Lost / Won buttons
+ # can_outcome - an open proposal the user can update, on hold included: Lost / Won buttons
+ # can_hold  - in progress and not on hold: Put on hold button
+ # can_resume - on hold: Resume button
+ # modified  - changed since its last generation: winning asks for a confirmation
  # can_duplicate - the user can create proposals: Duplicate button
  # customer_url - won proposal: the customer wizard prefilled from it, empty otherwise
  # renewal   - renewed subscription or contract (PresaleRenewal::getSourceLabel()), empty when none
@@ -52,7 +55,7 @@
 
 <div class="container-fluid py-3">
     <div class="d-flex align-items-center flex-wrap gap-2 mb-3">
-        <span class="badge bg-secondary-lt fs-6">{{ status }}</span>
+        <span class="badge {{ proposal.status == 6 ? 'bg-yellow-lt' : 'bg-secondary-lt' }} fs-6">{{ status }}</span>
         {% if proposal.reference %}<span class="badge bg-blue-lt fs-6">{{ proposal.reference }}</span>{% endif %}
         <span class="text-muted">{{ __('Progress', 'manageentities') }} : {{ proposal.step }} / {{ steps|length }}</span>
         <div class="ms-auto d-flex gap-2">
@@ -67,7 +70,7 @@
                 </a>
             {% endif %}
             {% if can_outcome %}
-                {{ outcome.buttons(proposal.id, action_url, proposal.version > 0, proposal.status == 1 and proposal.version > 0, false, 'btn-sm', false, proposal.status == 2) }}
+                {{ outcome.buttons(proposal.id, action_url, proposal.version > 0, modified, false, 'btn-sm', false, proposal.status == 2, can_hold, can_resume) }}
             {% endif %}
             {% if can_reactivate %}
                 <form method="post" action="{{ action_url }}" class="d-inline">
