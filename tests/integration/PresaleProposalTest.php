@@ -203,6 +203,209 @@ class PresaleProposalTest extends DbTestCase
         $this->runAction($proposal, 'reactivate');
     }
 
+    public function testAProposalOnHoldIsFrozenThenResumedWithItsStatus(): void
+    {
+        $client   = $this->createPresaleClient();
+        $proposal = $this->createProposal($client, ['status' => PresaleProposal::STATUS_SENT, 'version' => 1]);
+        $criteria = [PresaleProposal::getTable() . '.plugin_manageentities_presaleclients_id' => $client->getID()];
+
+        $this->assertTrue(PresaleWizard::getOpenProposals($criteria)[0]['can_hold']);
+
+        $this->runAction($proposal, 'hold');
+
+        $proposal->getFromDB($proposal->getID());
+        $this->assertSame(PresaleProposal::STATUS_ON_HOLD, (int) $proposal->fields['status']);
+        $this->assertSame(PresaleProposal::STATUS_SENT, (int) $proposal->fields['hold_status']);
+        // Still in progress, offering to resume it instead of putting it on hold
+        $rows = PresaleWizard::getOpenProposals($criteria);
+        $this->assertCount(1, $rows);
+        $this->assertTrue($rows[0]['is_on_hold']);
+        $this->assertFalse($rows[0]['can_hold']);
+        $this->assertFalse($rows[0]['can_send']);
+
+        // Frozen: nothing generated, sent or put on hold again until resumed
+        foreach (['generate', 'sent', 'hold'] as $action) {
+            try {
+                $this->runAction($proposal, $action);
+                $this->fail("The action \"$action\" was allowed on a proposal on hold.");
+            } catch (AccessDeniedHttpException) {
+                // Expected
+            }
+        }
+
+        $this->runAction($proposal, 'resume');
+
+        $proposal->getFromDB($proposal->getID());
+        $this->assertSame(PresaleProposal::STATUS_SENT, (int) $proposal->fields['status']);
+        $this->assertSame(0, (int) $proposal->fields['hold_status']);
+    }
+
+    public function testAProposalOnHoldCanBeWonLostOrDeleted(): void
+    {
+        $client = $this->createPresaleClient();
+
+        $won = $this->createProposal($client, ['status' => PresaleProposal::STATUS_ON_HOLD, 'hold_status' => PresaleProposal::STATUS_SENT, 'version' => 1]);
+        $this->runAction($won, 'won');
+        $won->getFromDB($won->getID());
+        $this->assertSame(PresaleProposal::STATUS_WON, (int) $won->fields['status']);
+        $this->assertSame(0, (int) $won->fields['hold_status']);
+
+        $lost = $this->createProposal($client, ['status' => PresaleProposal::STATUS_ON_HOLD, 'hold_status' => PresaleProposal::STATUS_DRAFT]);
+        $this->runAction($lost, 'lost');
+        $lost->getFromDB($lost->getID());
+        $this->assertSame(PresaleProposal::STATUS_LOST, (int) $lost->fields['status']);
+        $this->assertSame(0, (int) $lost->fields['hold_status']);
+
+        $deleted = $this->createProposal($client, ['status' => PresaleProposal::STATUS_ON_HOLD, 'hold_status' => PresaleProposal::STATUS_DRAFT]);
+        $this->runAction($deleted, 'delete');
+        $this->assertFalse(PresaleProposal::getById($deleted->getID()));
+    }
+
+    public function testOnlyAProposalInProgressCanBePutOnHoldAndOnlyOneOnHoldResumed(): void
+    {
+        foreach (
+            [
+                'hold'   => [PresaleProposal::STATUS_WON, PresaleProposal::STATUS_LOST],
+                'resume' => [PresaleProposal::STATUS_DRAFT, PresaleProposal::STATUS_SENT, PresaleProposal::STATUS_WON],
+            ] as $action => $statuses
+        ) {
+            foreach ($statuses as $status) {
+                $proposal = $this->createProposal($this->createPresaleClient(), ['status' => $status, 'version' => 1]);
+                try {
+                    $this->runAction($proposal, $action);
+                    $this->fail("The action \"$action\" was allowed on a proposal of status $status.");
+                } catch (AccessDeniedHttpException) {
+                    // Expected
+                }
+                $proposal->getFromDB($proposal->getID());
+                $this->assertSame($status, (int) $proposal->fields['status']);
+            }
+        }
+    }
+
+    public function testAProposalOnHoldOffersToResumeItWhereverItIsShown(): void
+    {
+        $proposal = $this->createProposal($this->createPresaleClient(), [
+            'status'      => PresaleProposal::STATUS_ON_HOLD,
+            'hold_status' => PresaleProposal::STATUS_SENT,
+            'version'     => 1,
+            'step'        => PresaleWizard::STEP_GENERATE,
+        ]);
+        $id = $proposal->getID();
+
+        $loader = \Glpi\Application\View\TemplateRenderer::getInstance()->getEnvironment()->getLoader();
+        if ($loader instanceof \Twig\Loader\FilesystemLoader && !in_array('manageentities', $loader->getNamespaces(), true)) {
+            $loader->addPath(dirname(__DIR__, 2) . '/templates', 'manageentities');
+        }
+        $render = static function (callable $display): string {
+            ob_start();
+            try {
+                $display();
+            } finally {
+                $html = (string) ob_get_clean();
+            }
+            return $html;
+        };
+
+        // Summary: resumed, won or lost, not edited nor put on hold again
+        $html = $render(static fn() => $proposal->showForm($id));
+        $this->assertStringContainsString('value="resume"', $html);
+        $this->assertStringContainsString('value="won"', $html);
+        $this->assertStringContainsString('value="lost"', $html);
+        $this->assertStringNotContainsString('value="hold"', $html);
+        $this->assertStringNotContainsString('?id=' . $id . '&amp;step=', $html);
+
+        // Wizard: read only, the banner resumes it
+        $html = $render(static fn() => PresaleWizard::renderStep($id, PresaleWizard::STEP_GENERATE));
+        $this->assertStringContainsString('value="resume"', $html);
+        $this->assertStringContainsString('<fieldset disabled', $html);
+
+        // Tab of the clients management: its badge and the resume button of its row
+        $entities_id = $this->getTestRootEntity(true);
+        $html = $render(static fn() => \GlpiPlugin\Manageentities\Entity::showOpenProposals([$entities_id]));
+        $this->assertStringContainsString('ti ti-player-pause', $html);
+        $this->assertStringContainsString('value="resume"', $html);
+    }
+
+    public function testAnActionOfAListGoesBackToThePageOfTheList(): void
+    {
+        global $CFG_GLPI;
+
+        $client   = $this->createPresaleClient();
+        $sent     = $this->createProposal($client, ['status' => PresaleProposal::STATUS_GENERATED, 'version' => 1]);
+        $hold     = $this->createProposal($client);
+        $deleted  = $this->createProposal($client);
+        $list_url = $CFG_GLPI['url_base'] . '/plugins/manageentities/front/entity.php';
+        $post     = static function (PresaleProposal $proposal, string $action): string {
+            try {
+                PresaleWizard::handleAction(['id' => $proposal->getID(), 'presale_action' => $action, 'back_to_home' => 1]);
+            } catch (\Glpi\Exception\RedirectException $e) {
+                return $e->getResponse()->getTargetUrl();
+            }
+            return '';
+        };
+
+        $referer = $_SERVER['HTTP_REFERER'] ?? null;
+        try {
+            // From the clients management: it stays there
+            $_SERVER['HTTP_REFERER'] = $list_url;
+            $this->assertSame($list_url, $post($sent, 'sent'));
+            $this->assertSame($list_url, $post($hold, 'hold'));
+            $this->assertSame($list_url, $post($hold, 'resume'));
+            // The prospect keeps other proposals: back to the list as well
+            $this->assertSame($list_url, $post($deleted, 'delete'));
+
+            // Without referer: the landing page of the section
+            unset($_SERVER['HTTP_REFERER']);
+            $this->assertSame(PresaleWizard::getFormUrl(), $post($hold, 'hold'));
+        } finally {
+            if ($referer === null) {
+                unset($_SERVER['HTTP_REFERER']);
+            } else {
+                $_SERVER['HTTP_REFERER'] = $referer;
+            }
+        }
+
+        // From the summary of the proposal (no back_to_home): back to it
+        $this->assertStringEndsWith(PresaleProposal::getFormURLWithID($hold->getID(), false), $this->runAction($hold, 'resume'));
+    }
+
+    public function testDeletingTheLastProposalOfAProspectFromItsFormGoesBackToTheLandingPage(): void
+    {
+        $client   = $this->createPresaleClient();
+        $proposal = $this->createProposal($client);
+
+        $referer = $_SERVER['HTTP_REFERER'] ?? null;
+        $_SERVER['HTTP_REFERER'] = PresaleClient::getFormURLWithID($client->getID());
+        try {
+            PresaleWizard::handleAction(['id' => $proposal->getID(), 'presale_action' => 'delete', 'back_to_home' => 1]);
+            $this->fail('The action did not redirect.');
+        } catch (\Glpi\Exception\RedirectException $e) {
+            // The prospect left without proposal is removed with it: its form is gone
+            $this->assertSame(PresaleWizard::getFormUrl(), $e->getResponse()->getTargetUrl());
+            $this->assertFalse(PresaleClient::getById($client->getID()));
+        } finally {
+            if ($referer === null) {
+                unset($_SERVER['HTTP_REFERER']);
+            } else {
+                $_SERVER['HTTP_REFERER'] = $referer;
+            }
+        }
+    }
+
+    public function testAProposalModifiedThenPutOnHoldStillWarnsBeforeBeingWon(): void
+    {
+        $client   = $this->createPresaleClient();
+        $proposal = $this->createProposal($client, ['version' => 1]);
+        $criteria = [PresaleProposal::getTable() . '.plugin_manageentities_presaleclients_id' => $client->getID()];
+
+        $this->runAction($proposal, 'hold');
+
+        $this->assertTrue(PresaleWizard::getOpenProposals($criteria)[0]['modified']);
+        // Without a stored status, it is resumed as a draft
+        $this->assertSame(PresaleProposal::STATUS_DRAFT, PresaleProposal::getResumeStatus(['hold_status' => 0]));
+    }
+
     // -------------------------------------------------------------------------
     // Duplication and deletion
     // -------------------------------------------------------------------------

@@ -153,7 +153,18 @@ class PresaleWizard
         return $proposal;
     }
 
+    /**
+     * In progress and not on hold: its steps can be saved, it can be generated
+     */
     private static function isEditable(PresaleProposal $proposal): bool
+    {
+        return in_array((int) $proposal->fields['status'], PresaleProposal::getEditableStatuses(), true);
+    }
+
+    /**
+     * In progress, on hold included: it can be won, lost or deleted
+     */
+    private static function isOpen(PresaleProposal $proposal): bool
     {
         return in_array((int) $proposal->fields['status'], PresaleProposal::getOpenStatuses(), true);
     }
@@ -230,6 +241,7 @@ class PresaleWizard
                 $proposals . '.id',
                 $proposals . '.name',
                 $proposals . '.status',
+                $proposals . '.hold_status',
                 $proposals . '.step',
                 $proposals . '.version',
                 $proposals . '.total_ht',
@@ -280,7 +292,10 @@ class PresaleWizard
                 // Its last generated version is the one to send
                 'can_send'   => (int) $data['status'] === PresaleProposal::STATUS_GENERATED,
                 'is_sent'    => (int) $data['status'] === PresaleProposal::STATUS_SENT,
-                'modified'   => (int) $data['version'] > 0 && (int) $data['status'] === PresaleProposal::STATUS_DRAFT,
+                'modified'   => PresaleProposal::isModifiedSinceGeneration($data),
+                // Put on hold from any other status in progress, resumed to the one it had
+                'can_hold'   => in_array((int) $data['status'], PresaleProposal::getEditableStatuses(), true),
+                'is_on_hold' => (int) $data['status'] === PresaleProposal::STATUS_ON_HOLD,
             ];
         }
 
@@ -377,6 +392,11 @@ class PresaleWizard
             'proposal'      => $proposal?->fields,
             'client_name'   => $proposal !== null ? self::loadClient($proposal)->fields['name'] : '',
             'readonly'      => $proposal !== null && !self::isEditable($proposal),
+            // On hold: read only until resumed, from the banner
+            'on_hold'       => $proposal !== null && (int) $proposal->fields['status'] === PresaleProposal::STATUS_ON_HOLD,
+            'can_resume'    => $proposal !== null
+                && (int) $proposal->fields['status'] === PresaleProposal::STATUS_ON_HOLD
+                && $proposal->can($proposal->getID(), UPDATE),
             'form_url'      => self::getFormUrl(),
             'step_url'      => $proposal !== null
                 ? self::getFormUrl() . '?id=' . $proposal->getID() . '&step='
@@ -2128,8 +2148,8 @@ class PresaleWizard
     }
 
     /**
-     * Actions of the last step, of the proposal form and of the list: generate, won, lost,
-     * reactivate, delete, delete a version
+     * Actions of the last step, of the proposal form and of the list: generate, sent, on hold,
+     * resume, won, lost, reactivate, duplicate, delete, delete a version
      *
      * @param array $input $_POST
      */
@@ -2192,10 +2212,10 @@ class PresaleWizard
                 // Only a proposal generated at least once can be won: the customer signed a
                 // document. A change after the generation made it a draft again: it is won on
                 // its last generated version.
-                if (!self::isEditable($proposal) || (int) $proposal->fields['version'] === 0) {
+                if (!self::isOpen($proposal) || (int) $proposal->fields['version'] === 0) {
                     throw new AccessDeniedHttpException();
                 }
-                $proposal->update(['id' => $id, 'status' => PresaleProposal::STATUS_WON]);
+                $proposal->update(['id' => $id, 'status' => PresaleProposal::STATUS_WON, 'hold_status' => 0]);
                 $proposal->getFromDB($id);
                 \NotificationEvent::raiseEvent(NotificationTargetPresaleProposal::EVENT_WON, $proposal);
                 Session::addMessageAfterRedirect(__('The proposal is won: create the customer from it.', 'manageentities'));
@@ -2213,13 +2233,39 @@ class PresaleWizard
                 Session::addMessageAfterRedirect(__('The proposal is marked as sent.', 'manageentities'));
                 break;
 
-            case 'lost':
+            case 'hold':
+                // The prospect postpones its decision: frozen, still in progress
                 if (!self::isEditable($proposal)) {
+                    throw new AccessDeniedHttpException();
+                }
+                $proposal->update([
+                    'id'          => $id,
+                    'status'      => PresaleProposal::STATUS_ON_HOLD,
+                    'hold_status' => $status,
+                ]);
+                Session::addMessageAfterRedirect(__('The proposal is on hold.', 'manageentities'));
+                break;
+
+            case 'resume':
+                if ($status !== PresaleProposal::STATUS_ON_HOLD) {
+                    throw new AccessDeniedHttpException();
+                }
+                $proposal->update([
+                    'id'          => $id,
+                    'status'      => PresaleProposal::getResumeStatus($proposal->fields),
+                    'hold_status' => 0,
+                ]);
+                Session::addMessageAfterRedirect(__('The proposal is resumed.', 'manageentities'));
+                break;
+
+            case 'lost':
+                if (!self::isOpen($proposal)) {
                     throw new AccessDeniedHttpException();
                 }
                 $proposal->update([
                     'id'           => $id,
                     'status'       => PresaleProposal::STATUS_LOST,
+                    'hold_status'  => 0,
                     'archive_date' => $_SESSION['glpi_currenttime'],
                 ]);
                 self::refreshClientArchive((int) $proposal->fields['plugin_manageentities_presaleclients_id']);
@@ -2258,22 +2304,37 @@ class PresaleWizard
                 // no break
             case 'delete':
                 // A proposal in progress, never a won one: it made a customer
-                if (!self::isEditable($proposal) || !$proposal->can($id, PURGE)) {
+                if (!self::isOpen($proposal) || !$proposal->can($id, PURGE)) {
                     throw new AccessDeniedHttpException();
                 }
                 $clients_id = (int) $proposal->fields['plugin_manageentities_presaleclients_id'];
                 $proposal->delete(['id' => $id], true);
                 self::removeUnusedClient($clients_id);
                 Session::addMessageAfterRedirect(__('The proposal has been deleted.', 'manageentities'));
-                Html::redirect(self::getFormUrl());
+                // The form of a prospect removed with its last proposal cannot be shown again
+                Html::redirect(
+                    !empty($input['back_to_home']) && PresaleClient::getById($clients_id) !== false
+                        ? self::getBackToListUrl()
+                        : self::getFormUrl(),
+                );
 
                 // no break
             default:
                 throw new AccessDeniedHttpException();
         }
 
-        // Back to the list of the section when the action was made from there
-        Html::redirect(!empty($input['back_to_home']) ? self::getFormUrl() : PresaleProposal::getFormURLWithID($id));
+        // Back to the list the action was made from, the form of the proposal otherwise
+        Html::redirect(!empty($input['back_to_home']) ? self::getBackToListUrl() : PresaleProposal::getFormURLWithID($id));
+    }
+
+    /**
+     * Page of the list an action was made from: the landing page of the section, the form of a
+     * prospect or the clients management (front/entity.php). The landing page when the browser
+     * sent no referer.
+     */
+    private static function getBackToListUrl(): string
+    {
+        return Html::getRefererUrl() !== null ? Html::getBackUrl() : self::getFormUrl();
     }
 
     /**

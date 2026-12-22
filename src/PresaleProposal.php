@@ -52,6 +52,8 @@ class PresaleProposal extends CommonDBTM
     public const STATUS_LOST      = 4;
     /** Generated and sent to the prospect, waiting for its answer */
     public const STATUS_SENT      = 5;
+    /** Paused at the request of the prospect: kept in progress, frozen until resumed */
+    public const STATUS_ON_HOLD   = 6;
 
     /** Estimate by the project manager (estimate_status) */
     public const ESTIMATE_NONE      = 0;
@@ -77,7 +79,8 @@ class PresaleProposal extends CommonDBTM
             self::STATUS_DRAFT     => __('Draft', 'manageentities'),
             self::STATUS_GENERATED => __('Generated', 'manageentities'),
             self::STATUS_SENT      => __('Sent', 'manageentities'),
-            self::STATUS_WON       => __('Won', 'manageentities'),
+            self::STATUS_ON_HOLD   => __('On hold', 'manageentities'),
+            self::STATUS_WON      => __('Won', 'manageentities'),
             self::STATUS_LOST      => __('Lost (archived)', 'manageentities'),
         ];
     }
@@ -102,13 +105,53 @@ class PresaleProposal extends CommonDBTM
     }
 
     /**
-     * Statuses still in progress, shown by default in the list
+     * Statuses still in progress, shown by default in the list: they can be won, lost or
+     * deleted
      *
      * @return int[]
      */
     public static function getOpenStatuses(): array
     {
+        return [...self::getEditableStatuses(), self::STATUS_ON_HOLD];
+    }
+
+    /**
+     * Statuses in progress that can be modified, generated or put on hold: a proposal on hold
+     * has to be resumed first
+     *
+     * @return int[]
+     */
+    public static function getEditableStatuses(): array
+    {
         return [self::STATUS_DRAFT, self::STATUS_GENERATED, self::STATUS_SENT];
+    }
+
+    /**
+     * Status given back to a proposal on hold when resumed: the one it had when put on hold
+     *
+     * @param array $fields fields of the proposal
+     */
+    public static function getResumeStatus(array $fields): int
+    {
+        $status = (int) ($fields['hold_status'] ?? 0);
+
+        return in_array($status, self::getEditableStatuses(), true) ? $status : self::STATUS_DRAFT;
+    }
+
+    /**
+     * Changed since its last generation (a draft with a version, or put on hold as such):
+     * winning it asks for a confirmation
+     *
+     * @param array $fields fields of the proposal
+     */
+    public static function isModifiedSinceGeneration(array $fields): bool
+    {
+        $status = (int) $fields['status'];
+        if ($status === self::STATUS_ON_HOLD) {
+            $status = self::getResumeStatus($fields);
+        }
+
+        return (int) $fields['version'] > 0 && $status === self::STATUS_DRAFT;
     }
 
     public static function getMenuContent()
@@ -369,8 +412,9 @@ class PresaleProposal extends CommonDBTM
         $recipient = new PresaleContact();
         $recipient->getFromDB((int) $this->fields['plugin_manageentities_presalecontacts_id']);
 
-        $editable = in_array((int) $this->fields['status'], self::getOpenStatuses(), true)
-            && $this->can($ID, UPDATE);
+        $status     = (int) $this->fields['status'];
+        $can_update = $this->can($ID, UPDATE);
+        $editable   = in_array($status, self::getEditableStatuses(), true) && $can_update;
 
         // Latest generated version, downloadable from the summary
         $document_url = '';
@@ -397,8 +441,12 @@ class PresaleProposal extends CommonDBTM
                     . ((int) $this->fields['step'] >= PresaleWizard::STEP_GENERAL ? PresaleWizard::STEP_GENERATE : PresaleWizard::STEP_CLIENT)
                 : '',
             'document_url'   => $document_url,
-            'can_outcome'    => $editable,
-            'can_reactivate' => (int) $this->fields['status'] === self::STATUS_LOST && $this->can($ID, UPDATE),
+            // On hold: won or lost as well, modified once resumed
+            'can_outcome'    => in_array($status, self::getOpenStatuses(), true) && $can_update,
+            'can_hold'       => $editable,
+            'can_resume'     => $status === self::STATUS_ON_HOLD && $can_update,
+            'modified'       => self::isModifiedSinceGeneration($this->fields),
+            'can_reactivate' => $status === self::STATUS_LOST && $can_update,
             'can_duplicate'  => self::canCreate(),
             // Won: the customer wizard prefilled from it, until its document went with a contract
             'customer_url'   => (int) $this->fields['status'] === self::STATUS_WON
@@ -435,6 +483,7 @@ class PresaleProposal extends CommonDBTM
                             `name` varchar(255) DEFAULT NULL,
                             `reference` varchar(32) DEFAULT NULL COMMENT 'set at the first generation, e.g. SOC261019',
                             `status` tinyint NOT NULL DEFAULT '1' COMMENT '1=draft, 2=generated, 3=won, 4=lost (archived)',
+                            `hold_status` tinyint NOT NULL DEFAULT '0' COMMENT 'on hold: status given back when resumed',
                             `step` tinyint NOT NULL DEFAULT '0' COMMENT 'last validated step of the wizard',
                             `sales_users_id` int {$default_key_sign} NOT NULL DEFAULT '0' COMMENT 'RELATION to glpi_users (id)',
                             `sales_name` varchar(255) DEFAULT NULL,
@@ -502,6 +551,8 @@ class PresaleProposal extends CommonDBTM
             'contracts_id' => ['fkey', 'RELATION to glpi_contracts (id) — expiring contract followed by the proposal', 'plugin_manageentities_editorsubscriptions_id'],
             // Won proposal converted into a customer (the wizard went through)
             'conversion_date' => ['timestamp NULL DEFAULT NULL', 'won proposal: the customer wizard went through (PresaleConversion::afterCommit())', 'archive_date'],
+            // Proposal put on hold: its status before, given back when resumed
+            'hold_status' => ['tinyint NOT NULL DEFAULT \'0\'', 'on hold: status given back when resumed', 'status'],
         ];
         $add_conversion_date = !$DB->fieldExists($table, 'conversion_date');
         $changed = false;
