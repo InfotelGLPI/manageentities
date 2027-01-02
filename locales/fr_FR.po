@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-22 16:09+0000\n"
+"POT-Creation-Date: 2027-01-02 15:16+0000\n"
 "PO-Revision-Date: 2020-11-02 16:08+0000\n"
 "Last-Translator: Xavier CAILLAUD <thetsmr@gmail.com>, 2026\n"
 "Language-Team: French (France) (https://app.transifex.com/infotelGLPI/teams/"
@@ -137,7 +137,7 @@ msgstr[2] "%d règles créées"
 msgid "%s (archived)"
 msgstr "%s (archivé)"
 
-#: src/PresaleWizard.php:2428 src/PresaleAnnexTypeTransfer.php:248
+#: src/PresaleAnnexTypeTransfer.php:248 src/PresaleWizard.php:2428
 #, php-format
 msgid "%s (copy)"
 msgstr "%s (copie)"
@@ -147,8 +147,8 @@ msgstr "%s (copie)"
 msgid "%s client(s) able to open tickets"
 msgstr "%s client(s) peuvent ouvrir des tickets"
 
-#: src/DexWizard.php:713 src/DexWizard.php:718 src/DexWizard.php:722
-#: src/DexWizard.php:726 src/PresaleWizard.php:1038 src/DatWizard.php:710
+#: src/PresaleWizard.php:1038 src/DexWizard.php:713 src/DexWizard.php:718
+#: src/DexWizard.php:722 src/DexWizard.php:726 src/DatWizard.php:710
 #: src/DatWizard.php:715 src/DatWizard.php:719 src/DatWizard.php:723
 #, php-format
 msgid "%s is mandatory"
@@ -294,15 +294,15 @@ msgstr "Active"
 msgid "Active editor subscription"
 msgstr "Souscription active éditeur"
 
-#: ⁨standard input⁩:206 ⁨standard input⁩:104 ⁨standard input⁩:108 ⁨standard input⁩:99
+#: ⁨standard input⁩:161 ⁨standard input⁩:196 ⁨standard input⁩:206 ⁨standard input⁩:85
+#: ⁨standard input⁩:89 ⁨standard input⁩:99 ⁨standard input⁩:104 ⁨standard input⁩:108
 #: ⁨standard input⁩:281 ⁨standard input⁩:284 ⁨standard input⁩:353 ⁨standard input⁩:356
-#: ⁨standard input⁩:85 ⁨standard input⁩:89 ⁨standard input⁩:266 ⁨standard input⁩:196
-#: ⁨standard input⁩:161 ⁨standard input⁩:77
+#: ⁨standard input⁩:77 ⁨standard input⁩:266
 msgid "Add"
 msgstr "Ajouter"
 
-#: ⁨standard input⁩:128 ⁨standard input⁩:131 ⁨standard input⁩:39 ⁨standard input⁩:88
-#: ⁨standard input⁩:110
+#: ⁨standard input⁩:128 ⁨standard input⁩:131 ⁨standard input⁩:88 ⁨standard input⁩:110
+#: ⁨standard input⁩:39
 msgctxt "button"
 msgid "Add"
 msgstr "Ajouter"
@@ -315,7 +315,7 @@ msgstr "Ajoutez 12 mois à la période contractuelle initiale"
 msgid "Add a company"
 msgstr "Ajouter une société"
 
-#: ⁨standard input⁩:50 ⁨standard input⁩:286
+#: ⁨standard input⁩:286 ⁨standard input⁩:50
 msgid "Add a contact"
 msgstr "Ajouter un contact"
 
@@ -323,7 +323,7 @@ msgstr "Ajouter un contact"
 msgid "Add a document"
 msgstr "Ajouter un document"
 
-#: ⁨standard input⁩:327 ⁨standard input⁩:95 ⁨standard input⁩:112
+#: ⁨standard input⁩:112 ⁨standard input⁩:95 ⁨standard input⁩:327
 msgid "Add a line"
 msgstr "Ajouter une ligne"
 
@@ -380,8 +380,8 @@ msgstr "Ajouter cette tâche"
 msgid "Add user"
 msgstr "Ajouter un intervenant"
 
-#: ⁨standard input⁩:76 ⁨standard input⁩:133 ⁨standard input⁩:95 ⁨standard input⁩:75
-#: ⁨standard input⁩:225 ⁨standard input⁩:104 ⁨standard input⁩:63
+#: ⁨standard input⁩:104 ⁨standard input⁩:225 ⁨standard input⁩:75 ⁨standard input⁩:95
+#: ⁨standard input⁩:76 ⁨standard input⁩:133 ⁨standard input⁩:63
 msgid "Address"
 msgstr "Adresse"
 
@@ -401,7 +401,7 @@ msgstr "Donnée administrative"
 msgid "Administrative data updated"
 msgstr "Données administratives mises à jour"
 
-#: ⁨standard input⁩:47 ⁨standard input⁩:53
+#: ⁨standard input⁩:53 ⁨standard input⁩:47
 msgid "Affected to"
 msgstr "Affecté à"
 
@@ -409,7 +409,7 @@ msgstr "Affecté à"
 msgid "Age (days)"
 msgstr "Age (jours)"
 
-#: ⁨standard input⁩:47 ⁨standard input⁩:56 ⁨standard input⁩:46
+#: ⁨standard input⁩:56 ⁨standard input⁩:47 ⁨standard input⁩:46
 msgid "All"
 msgstr "Tous"
 
@@ -448,7 +448,7 @@ msgid "Allow periods on the same interval of dates"
 msgstr "Autoriser les interventions sur un même intervalle de date"
 
 #: src/Monthly.php:332 src/Monthly.php:342 src/Monthly.php:345
-#: ⁨standard input⁩:106 ⁨standard input⁩:108
+#: ⁨standard input⁩:108 ⁨standard input⁩:106
 msgid "Already charged"
 msgstr "Déjà facturé"
 
@@ -465,12 +465,12 @@ msgstr "Une erreur est survenue lors de la suppressions des données"
 msgid "An error happened while saving the data."
 msgstr "Une erreur est survenue lors de la sauvegarde des données."
 
-#: front/editorsubscription.form.php:101 src/EditorSubscriptionWizard.php:344
+#: src/EditorSubscriptionWizard.php:344 front/editorsubscription.form.php:101
 msgid "An error occurred while deleting."
 msgstr "Une erreur est survenue lors de la suppression."
 
-#: front/editorsubscription.form.php:59 front/editorsubscription.form.php:80
 #: src/EditorSubscriptionWizard.php:195 src/EditorSubscriptionWizard.php:247
+#: front/editorsubscription.form.php:59 front/editorsubscription.form.php:80
 msgid "An error occurred while saving."
 msgstr "Une erreur est survenue à la sauvegarde."
 
@@ -489,8 +489,8 @@ msgstr[0] "Ligne d'annexe"
 msgstr[1] "Lignes d'annexe"
 msgstr[2] "Lignes d'annexe"
 
-#: src/PresaleAnnexType.php:54 ⁨standard input⁩:208 ⁨standard input⁩:167
-#: ⁨standard input⁩:53
+#: src/PresaleAnnexType.php:54 ⁨standard input⁩:167 ⁨standard input⁩:53
+#: ⁨standard input⁩:208
 msgid "Annex model"
 msgid_plural "Annex models"
 msgstr[0] "Modèle d'annexe"
@@ -596,7 +596,7 @@ msgstr "Technicien(s) assigné"
 msgid "Assignment rule"
 msgstr "Règle métier"
 
-#: front/techleadrule.php:56 ⁨standard input⁩:55 ⁨standard input⁩:67
+#: front/techleadrule.php:56 ⁨standard input⁩:67 ⁨standard input⁩:55
 msgid "Assignment rules"
 msgstr "Règles métiers"
 
@@ -616,7 +616,7 @@ msgstr "Associer au ticket"
 msgid "Associated assistance contracts"
 msgstr "Contrats d'assistance associés"
 
-#: ⁨standard input⁩:300 ⁨standard input⁩:32 ⁨standard input⁩:95
+#: ⁨standard input⁩:32 ⁨standard input⁩:300 ⁨standard input⁩:95
 msgid "Associated commercial"
 msgid_plural "Associated business"
 msgstr[0] "Commercial associé"
@@ -654,9 +654,9 @@ msgstr "Au moins une prestation avec un tarif est requis"
 msgid "Attach documents"
 msgstr "Attacher des documents"
 
+#: src/NotificationTargetPresaleProposal.php:68 src/DexWizard.php:718
 #: src/NotificationTargetEntity.php:84 src/NotificationTargetEntity.php:109
-#: src/DexWizard.php:718 src/NotificationTargetPresaleProposal.php:68
-#: src/DatWizard.php:715 ⁨standard input⁩:65 ⁨standard input⁩:62 ⁨standard input⁩:55
+#: src/DatWizard.php:715 ⁨standard input⁩:55 ⁨standard input⁩:65 ⁨standard input⁩:62
 msgid "Author"
 msgstr "Auteur"
 
@@ -688,17 +688,17 @@ msgstr "Sauvegardes"
 msgid "Backups and processes"
 msgstr "Sauvegardes et processus"
 
-#: ⁨standard input⁩:180 ⁨standard input⁩:64 ⁨standard input⁩:60 ⁨standard input⁩:49
-#: ⁨standard input⁩:69
+#: ⁨standard input⁩:60 ⁨standard input⁩:64 ⁨standard input⁩:69 ⁨standard input⁩:180
+#: ⁨standard input⁩:49
 msgid "Begin date"
 msgstr "Date de début"
 
-#: src/WizardController.php:292 src/WizardController.php:330
-#: src/WizardController.php:973 src/EditorSubscriptionWizard.php:157
+#: src/EditorSubscriptionWizard.php:157 src/WizardController.php:292
+#: src/WizardController.php:330 src/WizardController.php:973
 msgid "Begin date is required"
 msgstr "La date de début est obligatoire"
 
-#: ⁨standard input⁩:50 ⁨standard input⁩:47
+#: ⁨standard input⁩:47 ⁨standard input⁩:50
 msgid "Build a financial proposal for a prospect or an existing client."
 msgstr ""
 "Construire une proposition financière pour un prospect ou un client existant."
@@ -715,8 +715,8 @@ msgstr "Génération du CRI"
 msgid "CSV"
 msgstr "CSV"
 
-#: ⁨standard input⁩:97 ⁨standard input⁩:100 ⁨standard input⁩:68 ⁨standard input⁩:98
-#: ⁨standard input⁩:124 ⁨standard input⁩:152 ⁨standard input⁩:182 ⁨standard input⁩:119
+#: ⁨standard input⁩:119 ⁨standard input⁩:98 ⁨standard input⁩:124 ⁨standard input⁩:152
+#: ⁨standard input⁩:182 ⁨standard input⁩:97 ⁨standard input⁩:100 ⁨standard input⁩:68
 msgid "Cancel"
 msgstr "Annuler"
 
@@ -810,8 +810,8 @@ msgstr ""
 "Choisir un utilisateur remplit les informations ci-dessous, qui restent "
 "modifiables : elles sont imprimées dans la proposition."
 
-#: ⁨standard input⁩:79 ⁨standard input⁩:143 ⁨standard input⁩:105 ⁨standard input⁩:77
-#: ⁨standard input⁩:231
+#: ⁨standard input⁩:231 ⁨standard input⁩:77 ⁨standard input⁩:105 ⁨standard input⁩:79
+#: ⁨standard input⁩:143
 msgid "City"
 msgstr "Ville"
 
@@ -819,12 +819,13 @@ msgstr "Ville"
 msgid "Clear the key"
 msgstr "Effacer la clé"
 
-#: src/Monthly.php:425 src/DirectHelpdesk.php:746 src/Followup.php:745
-#: src/Followup.php:979 src/DexWizard.php:713 src/Entity.php:1164
-#: src/Dashboard.php:263 src/Dashboard.php:331 src/Dashboard.php:386
-#: src/DatWizard.php:710 ⁨standard input⁩:64 ⁨standard input⁩:53 ⁨standard input⁩:46
-#: ⁨standard input⁩:175 ⁨standard input⁩:126 ⁨standard input⁩:141 ⁨standard input⁩:38
-#: ⁨standard input⁩:48 ⁨standard input⁩:82 ⁨standard input⁩:120 ⁨standard input⁩:165
+#: src/DirectHelpdesk.php:746 src/Monthly.php:425 src/Dashboard.php:263
+#: src/Dashboard.php:331 src/Dashboard.php:386 src/Entity.php:1164
+#: src/DexWizard.php:713 src/Followup.php:745 src/Followup.php:979
+#: src/DatWizard.php:710 ⁨standard input⁩:126 ⁨standard input⁩:141
+#: ⁨standard input⁩:175 ⁨standard input⁩:38 ⁨standard input⁩:46 ⁨standard input⁩:64
+#: ⁨standard input⁩:53 ⁨standard input⁩:48 ⁨standard input⁩:120 ⁨standard input⁩:165
+#: ⁨standard input⁩:82
 msgid "Client"
 msgid_plural "Clients"
 msgstr[0] "Client"
@@ -879,8 +880,8 @@ msgstr "État du contrat GLPI fermé"
 msgid "Closed contract period state"
 msgstr "État de la période contractuelle fermée"
 
-#: src/SubscriptionLevel.php:72 src/PresaleConversion.php:228 ⁨standard input⁩:99
-#: ⁨standard input⁩:191 ⁨standard input⁩:164 ⁨standard input⁩:122
+#: src/SubscriptionLevel.php:72 src/PresaleConversion.php:228
+#: ⁨standard input⁩:122 ⁨standard input⁩:164 ⁨standard input⁩:99 ⁨standard input⁩:191
 msgid "Cloud"
 msgstr "Cloud"
 
@@ -939,22 +940,22 @@ msgstr[2] "Commentaires"
 msgid "Comment of the project manager"
 msgstr "Commentaire du chef de projet"
 
-#: ⁨standard input⁩:65 ⁨standard input⁩:77 ⁨standard input⁩:98 ⁨standard input⁩:157
-#: ⁨standard input⁩:111 ⁨standard input⁩:99 ⁨standard input⁩:121 ⁨standard input⁩:85
-#: ⁨standard input⁩:261 ⁨standard input⁩:136
+#: ⁨standard input⁩:261 ⁨standard input⁩:85 ⁨standard input⁩:121 ⁨standard input⁩:99
+#: ⁨standard input⁩:77 ⁨standard input⁩:98 ⁨standard input⁩:65 ⁨standard input⁩:111
+#: ⁨standard input⁩:157 ⁨standard input⁩:136
 msgid "Comments"
 msgstr "Commentaires"
 
-#: src/Company.php:53 src/Dashboard.php:531 ⁨standard input⁩:86 ⁨standard input⁩:49
-#: ⁨standard input⁩:59 ⁨standard input⁩:43 ⁨standard input⁩:87
+#: src/Company.php:53 src/Dashboard.php:531 ⁨standard input⁩:86 ⁨standard input⁩:87
+#: ⁨standard input⁩:49 ⁨standard input⁩:59 ⁨standard input⁩:43
 msgid "Company"
 msgid_plural "Companies"
 msgstr[0] "Société"
 msgstr[1] "Sociétés"
 msgstr[2] "Sociétés"
 
-#: src/PresaleWizard.php:1032 ⁨standard input⁩:73 ⁨standard input⁩:215
-#: ⁨standard input⁩:103
+#: src/PresaleWizard.php:1032 ⁨standard input⁩:103 ⁨standard input⁩:215
+#: ⁨standard input⁩:73
 msgid "Company name"
 msgstr "Raison sociale"
 
@@ -986,8 +987,8 @@ msgstr "Consommation"
 msgid "Consumption summary"
 msgstr "Détail de la consommation"
 
-#: ⁨standard input⁩:87 ⁨standard input⁩:146 ⁨standard input⁩:38 ⁨standard input⁩:36
-#: ⁨standard input⁩:109 ⁨standard input⁩:79 ⁨standard input⁩:272
+#: ⁨standard input⁩:79 ⁨standard input⁩:272 ⁨standard input⁩:109 ⁨standard input⁩:38
+#: ⁨standard input⁩:36 ⁨standard input⁩:87 ⁨standard input⁩:146
 msgid "Contact"
 msgid_plural "Contacts"
 msgstr[0] "Contact"
@@ -1018,8 +1019,8 @@ msgid "Context, scope, constraints..."
 msgstr "Contexte, périmètre, contraintes..."
 
 #: src/WizardController.php:2145 src/WizardController.php:2162
-#: ⁨standard input⁩:48 ⁨standard input⁩:206 ⁨standard input⁩:46 ⁨standard input⁩:55
-#: ⁨standard input⁩:98 ⁨standard input⁩:40
+#: ⁨standard input⁩:48 ⁨standard input⁩:40 ⁨standard input⁩:98 ⁨standard input⁩:206
+#: ⁨standard input⁩:55 ⁨standard input⁩:46
 msgid "Contract"
 msgid_plural "Contracts"
 msgstr[0] "Contrat"
@@ -1042,9 +1043,9 @@ msgstr "Détail du contrat"
 msgid "Contract is imported in GLPI"
 msgstr "Le contrat est importé dans GLPI"
 
-#: src/CriDetail.php:588 src/CriDetail.php:850 src/CriPDF.php:585
-#: src/NotificationTargetContract.php:118
-#: src/NotificationTargetContract.php:153 ⁨standard input⁩:70
+#: src/CriPDF.php:585 src/NotificationTargetContract.php:118
+#: src/NotificationTargetContract.php:153 src/CriDetail.php:588
+#: src/CriDetail.php:850 ⁨standard input⁩:70
 msgid "Contract number"
 msgstr "N° du contrat"
 
@@ -1052,11 +1053,11 @@ msgstr "N° du contrat"
 msgid "Contract number is required"
 msgstr "Le numéro de contrat est obligatoire"
 
-#: src/Followup.php:879 src/Gantt.php:321
+#: src/Gantt.php:321 src/Followup.php:879
 msgid "Contract present"
 msgstr "Contrat présent"
 
-#: ⁨standard input⁩:125 ⁨standard input⁩:85
+#: ⁨standard input⁩:85 ⁨standard input⁩:125
 msgid "Contract type"
 msgstr "Type de contrat"
 
@@ -1086,8 +1087,8 @@ msgstr "Convertie"
 msgid "Copy of the production to the preproduction"
 msgstr "Copie de la production vers la préproduction"
 
-#: ⁨standard input⁩:81 ⁨standard input⁩:153 ⁨standard input⁩:115 ⁨standard input⁩:79
-#: ⁨standard input⁩:237
+#: ⁨standard input⁩:237 ⁨standard input⁩:79 ⁨standard input⁩:115 ⁨standard input⁩:81
+#: ⁨standard input⁩:153
 msgid "Country"
 msgstr "Etat"
 
@@ -1130,7 +1131,7 @@ msgstr "Créer le DAT"
 msgid "Create the DEX"
 msgstr "Créer le DEX"
 
-#: ⁨standard input⁩:121 ⁨standard input⁩:85
+#: ⁨standard input⁩:85 ⁨standard input⁩:121
 msgid "Create the customer"
 msgstr "Créer le client"
 
@@ -1167,8 +1168,8 @@ msgstr "Crédit épuisé"
 msgid "Crossed time"
 msgstr "Temps passé"
 
-#: src/CriDetail.php:586 src/CriDetail.php:845 src/CriDetail.php:933
-#: src/CriDetail.php:1433 src/CriPDF.php:615
+#: src/CriPDF.php:615 src/CriDetail.php:586 src/CriDetail.php:845
+#: src/CriDetail.php:933 src/CriDetail.php:1433
 msgid "Crossed time (itinerary including)"
 msgstr "Temps passé (trajet inclus)"
 
@@ -1249,17 +1250,17 @@ msgstr[0] "Modèle DEX"
 msgstr[1] "Modèles DEX"
 msgstr[2] "Modèles DEX"
 
-#: ⁨standard input⁩:81 ⁨standard input⁩:43 ⁨standard input⁩:84
+#: ⁨standard input⁩:43 ⁨standard input⁩:84 ⁨standard input⁩:81
 msgid "DNS name"
 msgstr "Nom DNS"
 
-#: src/Monthly.php:436 src/CriType.php:93 src/CriPrice.php:54
-#: src/CriPrice.php:91 src/CriPrice.php:179 src/CriPrice.php:327
+#: src/CriPrice.php:54 src/CriPrice.php:91 src/CriPrice.php:179
+#: src/CriPrice.php:327 src/Monthly.php:436 src/CriType.php:93
 #: ⁨standard input⁩:34
 msgid "Daily rate"
 msgstr "Tarif journalier"
 
-#: ⁨standard input⁩:302 ⁨standard input⁩:88
+#: ⁨standard input⁩:88 ⁨standard input⁩:302
 msgid "Daily rate excl. VAT"
 msgstr "Tarif journalier HT"
 
@@ -1279,9 +1280,9 @@ msgstr "Informations sur la base de données"
 msgid "Database installation"
 msgstr "Installation de la base de données"
 
-#: ⁨standard input⁩:66 ⁨standard input⁩:75 ⁨standard input⁩:251 ⁨standard input⁩:46
-#: ⁨standard input⁩:68 ⁨standard input⁩:35 ⁨standard input⁩:71 ⁨standard input⁩:39
-#: ⁨standard input⁩:55 ⁨standard input⁩:96 ⁨standard input⁩:78
+#: ⁨standard input⁩:35 ⁨standard input⁩:71 ⁨standard input⁩:55 ⁨standard input⁩:39
+#: ⁨standard input⁩:78 ⁨standard input⁩:68 ⁨standard input⁩:66 ⁨standard input⁩:96
+#: ⁨standard input⁩:46 ⁨standard input⁩:75 ⁨standard input⁩:251
 msgid "Date"
 msgstr "Date"
 
@@ -1289,11 +1290,11 @@ msgstr "Date"
 msgid "Date of"
 msgstr "Date de"
 
-#: src/Followup.php:882 src/Gantt.php:329 ⁨standard input⁩:137 ⁨standard input⁩:57
+#: src/Gantt.php:329 src/Followup.php:882 ⁨standard input⁩:137 ⁨standard input⁩:57
 msgid "Date of renewal"
 msgstr "Date de reconduction"
 
-#: src/Followup.php:881 src/Entity.php:1165 src/Gantt.php:325
+#: src/Entity.php:1165 src/Gantt.php:325 src/Followup.php:881
 #: ⁨standard input⁩:136 ⁨standard input⁩:53
 msgid "Date of signature"
 msgstr "Date de signature"
@@ -1303,7 +1304,7 @@ msgid "Date of signature is required"
 msgstr "La date de signature est obligatoire"
 
 #: src/NotificationTargetPresaleProposal.php:135 src/PresaleProposal.php:236
-#: ⁨standard input⁩:64 ⁨standard input⁩:72 ⁨standard input⁩:117
+#: ⁨standard input⁩:64 ⁨standard input⁩:117 ⁨standard input⁩:72
 msgid "Date of the contract"
 msgstr "Date du contrat"
 
@@ -1314,7 +1315,7 @@ msgstr[0] "Jour"
 msgstr[1] "Jours"
 msgstr[2] "Jours"
 
-#: ⁨standard input⁩:68 ⁨standard input⁩:307 ⁨standard input⁩:93
+#: ⁨standard input⁩:93 ⁨standard input⁩:307 ⁨standard input⁩:68
 msgid "Days"
 msgstr "Jours"
 
@@ -1403,9 +1404,9 @@ msgstr "Heure par défaut - Matin"
 msgid "Default time PM"
 msgstr "Heure par défaut - Après midi"
 
-#: ⁨standard input⁩:65 ⁨standard input⁩:67 ⁨standard input⁩:93 ⁨standard input⁩:102
-#: ⁨standard input⁩:236 ⁨standard input⁩:61 ⁨standard input⁩:66 ⁨standard input⁩:88
-#: ⁨standard input⁩:107 ⁨standard input⁩:42 ⁨standard input⁩:60
+#: ⁨standard input⁩:66 ⁨standard input⁩:61 ⁨standard input⁩:102 ⁨standard input⁩:236
+#: ⁨standard input⁩:88 ⁨standard input⁩:107 ⁨standard input⁩:93 ⁨standard input⁩:67
+#: ⁨standard input⁩:65 ⁨standard input⁩:42 ⁨standard input⁩:60
 msgid "Delete"
 msgstr "Supprimer"
 
@@ -1413,13 +1414,13 @@ msgstr "Supprimer"
 msgid "Delete and reinitialize"
 msgstr "Supprimer et réinitialiser"
 
-#: ⁨standard input⁩:213 ⁨standard input⁩:84 ⁨standard input⁩:79 ⁨standard input⁩:261
-#: ⁨standard input⁩:333 ⁨standard input⁩:65 ⁨standard input⁩:273 ⁨standard input⁩:178
-#: ⁨standard input⁩:80
+#: ⁨standard input⁩:80 ⁨standard input⁩:178 ⁨standard input⁩:213 ⁨standard input⁩:65
+#: ⁨standard input⁩:79 ⁨standard input⁩:84 ⁨standard input⁩:261 ⁨standard input⁩:333
+#: ⁨standard input⁩:273
 msgid "Delete permanently"
 msgstr "Supprimer définitivement"
 
-#: ⁨standard input⁩:50 ⁨standard input⁩:60 ⁨standard input⁩:100 ⁨standard input⁩:106
+#: ⁨standard input⁩:60 ⁨standard input⁩:100 ⁨standard input⁩:106 ⁨standard input⁩:50
 msgctxt "button"
 msgid "Delete permanently"
 msgstr "Supprimer définitivement"
@@ -1452,13 +1453,13 @@ msgstr "Supprimer cette version de la proposition ? Son document est supprimé.
 msgid "Deleting…"
 msgstr "Suppression..."
 
-#: ⁨standard input⁩:38 ⁨standard input⁩:74 ⁨standard input⁩:43 ⁨standard input⁩:101
-#: ⁨standard input⁩:199 ⁨standard input⁩:104 ⁨standard input⁩:159 ⁨standard input⁩:182
-#: ⁨standard input⁩:253 ⁨standard input⁩:49 ⁨standard input⁩:50 ⁨standard input⁩:70
+#: ⁨standard input⁩:49 ⁨standard input⁩:50 ⁨standard input⁩:70 ⁨standard input⁩:38
+#: ⁨standard input⁩:74 ⁨standard input⁩:101 ⁨standard input⁩:199 ⁨standard input⁩:43
+#: ⁨standard input⁩:104 ⁨standard input⁩:159 ⁨standard input⁩:182 ⁨standard input⁩:253
 msgid "Description"
 msgstr "Description"
 
-#: ⁨standard input⁩:81 ⁨standard input⁩:300 ⁨standard input⁩:48 ⁨standard input⁩:86
+#: ⁨standard input⁩:48 ⁨standard input⁩:86 ⁨standard input⁩:81 ⁨standard input⁩:300
 msgid "Designation"
 msgstr "Désignation"
 
@@ -1519,7 +1520,7 @@ msgstr[0] "Document"
 msgstr[1] "Documents"
 msgstr[2] "Documents"
 
-#: ⁨standard input⁩:62 ⁨standard input⁩:90
+#: ⁨standard input⁩:90 ⁨standard input⁩:62
 msgid "Download"
 msgstr "Télécharger"
 
@@ -1555,8 +1556,8 @@ msgctxt "button"
 msgid "Duplicate"
 msgstr "Dupliquer"
 
-#: ⁨standard input⁩:37 ⁨standard input⁩:73 ⁨standard input⁩:41 ⁨standard input⁩:105
-#: ⁨standard input⁩:83 ⁨standard input⁩:161 ⁨standard input⁩:197 ⁨standard input⁩:81
+#: ⁨standard input⁩:37 ⁨standard input⁩:73 ⁨standard input⁩:81 ⁨standard input⁩:41
+#: ⁨standard input⁩:83 ⁨standard input⁩:105 ⁨standard input⁩:161 ⁨standard input⁩:197
 msgid "Duration"
 msgstr "Durée"
 
@@ -1603,7 +1604,7 @@ msgstr "Editer"
 msgid "Edit in the wizard"
 msgstr "Modifier dans l'assistant"
 
-#: src/PresaleConversion.php:228 ⁨standard input⁩:166 ⁨standard input⁩:124
+#: src/PresaleConversion.php:228 ⁨standard input⁩:124 ⁨standard input⁩:166
 msgid "Editor"
 msgstr "Editeur"
 
@@ -1618,16 +1619,16 @@ msgstr "Souscription Editeur"
 msgid "Elements added through the wizard"
 msgstr "Éléments ajoutés via l'assistant"
 
-#: ⁨standard input⁩:149 ⁨standard input⁩:84 ⁨standard input⁩:85 ⁨standard input⁩:81
-#: ⁨standard input⁩:120 ⁨standard input⁩:89 ⁨standard input⁩:112 ⁨standard input⁩:244
+#: ⁨standard input⁩:112 ⁨standard input⁩:244 ⁨standard input⁩:89 ⁨standard input⁩:81
+#: ⁨standard input⁩:120 ⁨standard input⁩:84 ⁨standard input⁩:85 ⁨standard input⁩:149
 msgid "Email"
 msgid_plural "Emails"
 msgstr[0] "Email"
 msgstr[1] "Emails"
 msgstr[2] "Emails"
 
-#: ⁨standard input⁩:44 ⁨standard input⁩:47 ⁨standard input⁩:74 ⁨standard input⁩:124
-#: ⁨standard input⁩:225 ⁨standard input⁩:313 ⁨standard input⁩:45
+#: ⁨standard input⁩:45 ⁨standard input⁩:47 ⁨standard input⁩:44 ⁨standard input⁩:74
+#: ⁨standard input⁩:124 ⁨standard input⁩:225 ⁨standard input⁩:313
 msgid "Email address"
 msgstr "Courriel"
 
@@ -1637,11 +1638,11 @@ msgstr "Mois vides : 12."
 
 #: src/NotificationTargetEditorSubscription.php:110
 #: src/NotificationTargetEditorSubscription.php:147
-#: src/EditorSubscription.php:187 ⁨standard input⁩:99 ⁨standard input⁩:64
-#: ⁨standard input⁩:153 ⁨standard input⁩:106 ⁨standard input⁩:142 ⁨standard input⁩:195
-#: ⁨standard input⁩:41 ⁨standard input⁩:40 ⁨standard input⁩:69 ⁨standard input⁩:65
-#: ⁨standard input⁩:50 ⁨standard input⁩:120 ⁨standard input⁩:75 ⁨standard input⁩:80
-#: ⁨standard input⁩:33
+#: src/EditorSubscription.php:187 ⁨standard input⁩:99 ⁨standard input⁩:65
+#: ⁨standard input⁩:41 ⁨standard input⁩:106 ⁨standard input⁩:153 ⁨standard input⁩:64
+#: ⁨standard input⁩:33 ⁨standard input⁩:75 ⁨standard input⁩:80 ⁨standard input⁩:69
+#: ⁨standard input⁩:40 ⁨standard input⁩:142 ⁨standard input⁩:195 ⁨standard input⁩:50
+#: ⁨standard input⁩:120
 msgid "End date"
 msgstr "Date de fin"
 
@@ -1649,8 +1650,8 @@ msgstr "Date de fin"
 msgid "End date cannot be less than begin date"
 msgstr "La date de début ne peut pas être inférieure à la date de fin"
 
-#: src/WizardController.php:333 src/WizardController.php:976
-#: src/EditorSubscriptionWizard.php:160
+#: src/EditorSubscriptionWizard.php:160 src/WizardController.php:333
+#: src/WizardController.php:976
 msgid "End date is required"
 msgstr "La date de fin est obligatoire"
 
@@ -1658,18 +1659,18 @@ msgstr "La date de fin est obligatoire"
 msgid "End date must be after the begin date !"
 msgstr "La date de fin doit être postérieure à la date de début!"
 
-#: front/report_moving.form.php:43 front/report.form.php:46
-#: front/addelements.form.php:39 front/cridetail.form.php:53
-#: front/cridetail.form.php:56 front/cridetail.form.php:58
-#: front/directhelpdesk.php:41 front/directhelpdesk.php:44
-#: front/directhelpdesk.php:46 front/entity.php:71 front/entity.php:74
-#: front/entity.php:76 front/generatecri.php:36 front/generatecri.php:39
-#: front/generatecri.php:41 front/generatecri.form.php:132
-#: front/directhelpdesk.form.php:195 front/directhelpdesk.form.php:198
-#: front/directhelpdesk.form.php:200 front/report_occupation.form.php:43
-#: front/config.form.php:88 setup.php:275 src/TaskCategory.php:129
-#: src/Profile.php:51 src/Profile.php:102 src/GenerateCRI.php:947
-#: src/Preference.php:201 ⁨standard input⁩:36
+#: src/TaskCategory.php:129 src/Profile.php:51 src/Profile.php:102
+#: src/GenerateCRI.php:947 src/Preference.php:201 setup.php:275
+#: front/report.form.php:46 front/config.form.php:88
+#: front/generatecri.form.php:132 front/entity.php:71 front/entity.php:74
+#: front/entity.php:76 front/directhelpdesk.form.php:195
+#: front/directhelpdesk.form.php:198 front/directhelpdesk.form.php:200
+#: front/cridetail.form.php:53 front/cridetail.form.php:56
+#: front/cridetail.form.php:58 front/directhelpdesk.php:41
+#: front/directhelpdesk.php:44 front/directhelpdesk.php:46
+#: front/generatecri.php:36 front/generatecri.php:39 front/generatecri.php:41
+#: front/report_occupation.form.php:43 front/report_moving.form.php:43
+#: front/addelements.form.php:39 ⁨standard input⁩:36
 msgid "Entities portal"
 msgstr "Portail Clients"
 
@@ -1690,16 +1691,17 @@ msgid "Entities with neither an active contract nor a publisher subscription:"
 msgstr ""
 "Entités ne disposant ni d'un contrat actif ni d'une souscription éditeur :"
 
-#: src/NotificationTargetEntity.php:83 src/NotificationTargetEntity.php:108
+#: src/NotificationTargetContract.php:116
+#: src/NotificationTargetContract.php:151
 #: src/NotificationTargetEditorSubscription.php:104
 #: src/NotificationTargetEditorSubscription.php:141
-#: src/EditorSubscription.php:177 src/NotificationTargetContract.php:116
-#: src/NotificationTargetContract.php:151 ⁨standard input⁩:38 ⁨standard input⁩:247
-#: ⁨standard input⁩:60 ⁨standard input⁩:149 ⁨standard input⁩:205 ⁨standard input⁩:99
-#: ⁨standard input⁩:70 ⁨standard input⁩:58 ⁨standard input⁩:68 ⁨standard input⁩:45
-#: ⁨standard input⁩:34 ⁨standard input⁩:37 ⁨standard input⁩:43 ⁨standard input⁩:94
-#: ⁨standard input⁩:48 ⁨standard input⁩:95 ⁨standard input⁩:50 ⁨standard input⁩:40
-#: ⁨standard input⁩:30
+#: src/EditorSubscription.php:177 src/NotificationTargetEntity.php:83
+#: src/NotificationTargetEntity.php:108 ⁨standard input⁩:95 ⁨standard input⁩:48
+#: ⁨standard input⁩:94 ⁨standard input⁩:45 ⁨standard input⁩:99 ⁨standard input⁩:149
+#: ⁨standard input⁩:205 ⁨standard input⁩:60 ⁨standard input⁩:30 ⁨standard input⁩:34
+#: ⁨standard input⁩:40 ⁨standard input⁩:58 ⁨standard input⁩:68 ⁨standard input⁩:37
+#: ⁨standard input⁩:43 ⁨standard input⁩:38 ⁨standard input⁩:247 ⁨standard input⁩:70
+#: ⁨standard input⁩:50
 msgid "Entity"
 msgid_plural "Entities"
 msgstr[0] "Entité"
@@ -1714,12 +1716,12 @@ msgstr "L'entité existe déjà"
 msgid "Entity data is missing"
 msgstr "Les données de l'entité sont manquantes"
 
-#: src/Company.php:224 src/Company.php:307 src/WizardController.php:382
-#: src/WizardController.php:388 src/WizardController.php:403
-#: src/WizardController.php:482 src/WizardController.php:488
-#: src/WizardController.php:584 src/WizardController.php:1039
-#: src/WizardController.php:1627 src/WizardController.php:1643
-#: src/EditorSubscriptionWizard.php:239
+#: src/EditorSubscriptionWizard.php:239 src/Company.php:224 src/Company.php:307
+#: src/WizardController.php:382 src/WizardController.php:388
+#: src/WizardController.php:403 src/WizardController.php:482
+#: src/WizardController.php:488 src/WizardController.php:584
+#: src/WizardController.php:1039 src/WizardController.php:1627
+#: src/WizardController.php:1643
 msgid "Entity not found"
 msgstr "Entité non trouvée"
 
@@ -1747,7 +1749,7 @@ msgstr "Erreur à la création du type de gestion"
 msgid "Error unarchiving entity"
 msgstr "Erreur au désarchivage de l'entité"
 
-#: front/presaleestimate.form.php:44 src/PresaleProposal.php:283
+#: src/PresaleProposal.php:283 front/presaleestimate.form.php:44
 #: ⁨standard input⁩:275 ⁨standard input⁩:51
 msgid "Estimate"
 msgstr "Chiffrage"
@@ -1799,11 +1801,11 @@ msgstr "Chaque client disposant de tech lead en a un principal"
 msgid "Exceeding"
 msgstr "Dépassement"
 
-#: src/PresaleClient.php:154 ⁨standard input⁩:93 ⁨standard input⁩:158
+#: src/PresaleClient.php:154 ⁨standard input⁩:158 ⁨standard input⁩:93
 msgid "Existing customer"
 msgstr "Client existant"
 
-#: ⁨standard input⁩:56 ⁨standard input⁩:193
+#: ⁨standard input⁩:193 ⁨standard input⁩:56
 msgid "Existing customer:"
 msgstr "Client existant :"
 
@@ -1833,7 +1835,7 @@ msgstr "Souscriptions expirées à renouveler"
 msgid "Expired subscriptions without any proposal"
 msgstr "Souscriptions expirées sans proposition"
 
-#: src/PresaleAnnexType.php:175 ⁨standard input⁩:50 ⁨standard input⁩:40
+#: src/PresaleAnnexType.php:175 ⁨standard input⁩:40 ⁨standard input⁩:50
 msgid "Export"
 msgstr "Export"
 
@@ -1853,7 +1855,7 @@ msgstr "Exporter en JSON"
 msgid "Failed to check the sanity of the tables!"
 msgstr "Échec de la vérification de l'intégrité des tables !"
 
-#: ⁨standard input⁩:73 ⁨standard input⁩:108 ⁨standard input⁩:78
+#: ⁨standard input⁩:78 ⁨standard input⁩:73 ⁨standard input⁩:108
 msgid "Fax"
 msgstr "Fax"
 
@@ -1873,8 +1875,8 @@ msgstr "Filtré"
 msgid "Filtered by default state list"
 msgstr "Liste filtrée par défaut sur le statut"
 
-#: src/PresaleClient.php:134 src/PresaleProposal.php:65 ⁨standard input⁩:49
-#: ⁨standard input⁩:70
+#: src/PresaleClient.php:134 src/PresaleProposal.php:65 ⁨standard input⁩:70
+#: ⁨standard input⁩:49
 msgid "Financial proposal"
 msgid_plural "Financial proposals"
 msgstr[0] "Proposition financière"
@@ -1885,7 +1887,7 @@ msgstr[2] "Propositions financières"
 msgid "Finish without contract"
 msgstr "Terminer sans ajout de contrat"
 
-#: ⁨standard input⁩:59 ⁨standard input⁩:102
+#: ⁨standard input⁩:102 ⁨standard input⁩:59
 msgid "First name"
 msgstr "Prénom"
 
@@ -1927,12 +1929,12 @@ msgstr ""
 "période et est appliqué au contrat lorsque toutes les périodes sont "
 "clôturées."
 
-#: src/Followup.php:48 src/Entity.php:133 src/Entity.php:350 ⁨standard input⁩:42
+#: src/Entity.php:133 src/Entity.php:350 src/Followup.php:48 ⁨standard input⁩:42
 msgid "General follow-up"
 msgstr "Suivi général"
 
-#: src/DexWizard.php:69 src/DatWizard.php:72 ⁨standard input⁩:41
-#: ⁨standard input⁩:40 ⁨standard input⁩:56
+#: src/DexWizard.php:69 src/DatWizard.php:72 ⁨standard input⁩:56
+#: ⁨standard input⁩:40 ⁨standard input⁩:41
 msgid "General information"
 msgstr "Informations générales"
 
@@ -1977,7 +1979,7 @@ msgstr "Proposition générée : liée au contrat"
 msgid "Generation"
 msgstr "Génération"
 
-#: front/cri.form.php:43 src/Cri.php:275 src/CriDetail.php:717
+#: src/CriDetail.php:717 src/Cri.php:275 front/cri.form.php:43
 msgid "Generation of the intervention report"
 msgstr "Génération du rapport d'intervention"
 
@@ -2001,7 +2003,7 @@ msgstr "Assistance sur contrat"
 msgid "Helpdesk reports"
 msgstr "Rapports d'interventions"
 
-#: ⁨standard input⁩:57 ⁨standard input⁩:91 ⁨standard input⁩:68
+#: ⁨standard input⁩:68 ⁨standard input⁩:57 ⁨standard input⁩:91
 msgid "Hour"
 msgid_plural "Hours"
 msgstr[0] "Heure"
@@ -2012,16 +2014,16 @@ msgstr[2] "Heures"
 msgid "Hour of"
 msgstr "Heure de"
 
-#: src/Config.php:279 src/Contract.php:762 src/Contract.php:815
+#: src/Contract.php:762 src/Contract.php:815 src/Config.php:279
 msgid "Hourly"
 msgstr "Horaire"
 
-#: src/Monthly.php:437 src/CriPrice.php:56 src/CriPrice.php:93
-#: src/CriPrice.php:179 src/CriPrice.php:327 ⁨standard input⁩:34
+#: src/CriPrice.php:56 src/CriPrice.php:93 src/CriPrice.php:179
+#: src/CriPrice.php:327 src/Monthly.php:437 ⁨standard input⁩:34
 msgid "Hourly rate"
 msgstr "Tarif horaire"
 
-#: ⁨standard input⁩:83 ⁨standard input⁩:53 ⁨standard input⁩:86
+#: ⁨standard input⁩:53 ⁨standard input⁩:86 ⁨standard input⁩:83
 msgid "IP address"
 msgstr "Adresse IP"
 
@@ -2033,7 +2035,7 @@ msgstr "Impact"
 msgid "Import"
 msgstr "Importer"
 
-#: ⁨standard input⁩:220 ⁨standard input⁩:39 ⁨standard input⁩:34
+#: ⁨standard input⁩:34 ⁨standard input⁩:39 ⁨standard input⁩:220
 msgid "Import annex models"
 msgstr "Importer des modèles d'annexe"
 
@@ -2065,8 +2067,8 @@ msgstr "Les informations ont bien été ajoutées."
 msgid "Informations successfully deleted."
 msgstr "Les informations ont bien été supprimées"
 
-#: src/ContractDay.php:120 src/ContractDay.php:439 src/Monthly.php:431
-#: src/Followup.php:855 src/Gantt.php:400 ⁨standard input⁩:94 ⁨standard input⁩:71
+#: src/Monthly.php:431 src/ContractDay.php:120 src/ContractDay.php:439
+#: src/Gantt.php:400 src/Followup.php:855 ⁨standard input⁩:71 ⁨standard input⁩:94
 msgid "Initial credit"
 msgstr "Crédit initial"
 
@@ -2086,8 +2088,8 @@ msgstr "Paquets installés"
 msgid "Internal label"
 msgstr "Libellé interne"
 
-#: src/PresaleAnnexType.php:125 src/PresaleAnnexType.php:473 ⁨standard input⁩:82
-#: ⁨standard input⁩:48 ⁨standard input⁩:85
+#: src/PresaleAnnexType.php:125 src/PresaleAnnexType.php:473 ⁨standard input⁩:48
+#: ⁨standard input⁩:85 ⁨standard input⁩:82
 msgid "Internal name"
 msgstr "Nom interne"
 
@@ -2121,7 +2123,7 @@ msgstr "Intervention des prestations"
 msgid "Intervention periods of contract"
 msgstr "Interventions de la prestation du contrat"
 
-#: setup.php:164 src/Profile.php:107 src/Cri.php:57 src/Config.php:291
+#: src/Profile.php:107 src/Config.php:291 src/Cri.php:57 setup.php:164
 #: ⁨standard input⁩:32
 msgid "Intervention report"
 msgid_plural "Intervention reports"
@@ -2136,7 +2138,7 @@ msgstr[0] "Tâche d'intervention"
 msgstr[1] "Tâches d'interventions"
 msgstr[2] "Tâches d'interventions"
 
-#: src/CriType.php:45 ⁨standard input⁩:44 ⁨standard input⁩:86
+#: src/CriType.php:45 ⁨standard input⁩:86 ⁨standard input⁩:44
 msgid "Intervention type"
 msgid_plural "Intervention types"
 msgstr[0] "Type d'intervention"
@@ -2160,8 +2162,8 @@ msgstr "Interventions sur des contrats terminés"
 msgid "Invalid date of the contract."
 msgstr "Date du contrat invalide."
 
-#: front/entity.form.php:80 src/WizardController.php:247
 #: src/PresaleWizard.php:1045 src/PresaleWizard.php:1323
+#: src/WizardController.php:247 front/entity.form.php:80
 msgid "Invalid email address"
 msgstr "Courriel invalide"
 
@@ -2185,7 +2187,7 @@ msgstr "Est facturée"
 msgid "Is default"
 msgstr "Utilisé par défaut"
 
-#: ⁨standard input⁩:93 ⁨standard input⁩:86
+#: ⁨standard input⁩:86 ⁨standard input⁩:93
 msgid "Its model prefills the empty sections of the next steps."
 msgstr "Son modèle pré-remplit les sections vides des étapes suivantes."
 
@@ -2247,7 +2249,7 @@ msgstr "Dernière version générée : %s"
 msgid "Last intervention"
 msgstr "Dernière intervention"
 
-#: ⁨standard input⁩:54 ⁨standard input⁩:97
+#: ⁨standard input⁩:97 ⁨standard input⁩:54
 msgid "Last name"
 msgstr "Nom"
 
@@ -2259,7 +2261,7 @@ msgstr "Le nom est obligatoire"
 msgid "Last synchronization"
 msgstr "Dernière synchronisation"
 
-#: ⁨standard input⁩:107 ⁨standard input⁩:72
+#: ⁨standard input⁩:72 ⁨standard input⁩:107
 msgid "Last update"
 msgstr "Dernière modification"
 
@@ -2267,7 +2269,7 @@ msgstr "Dernière modification"
 msgid "Last visit"
 msgstr "Dernière visite"
 
-#: ⁨standard input⁩:63 ⁨standard input⁩:150
+#: ⁨standard input⁩:150 ⁨standard input⁩:63
 msgid "Latest"
 msgstr "Dernière"
 
@@ -2286,7 +2288,7 @@ msgstr ""
 "Les prospects partagés par l'éditeur dans Kiflo, mis à jour par la "
 "synchronisation"
 
-#: ⁨standard input⁩:96 ⁨standard input⁩:118
+#: ⁨standard input⁩:118 ⁨standard input⁩:96
 msgid "Leave the wizard without saving this page?"
 msgstr "Quitter l'assistant sans enregistrer cette page ?"
 
@@ -2363,8 +2365,8 @@ msgstr "Charger"
 msgid "Load (man-days)"
 msgstr "Charge (jours-homme)"
 
-#: src/EntityLogo.php:270 ⁨standard input⁩:101 ⁨standard input⁩:103
-#: ⁨standard input⁩:94 ⁨standard input⁩:96 ⁨standard input⁩:172
+#: src/EntityLogo.php:270 ⁨standard input⁩:172 ⁨standard input⁩:94
+#: ⁨standard input⁩:96 ⁨standard input⁩:101 ⁨standard input⁩:103
 msgid "Logo"
 msgstr "Logo"
 
@@ -2386,7 +2388,7 @@ msgstr "Logo (format JPG ou JPEG)"
 msgid "Logo of %s"
 msgstr "Logo de %s"
 
-#: ⁨standard input⁩:83 ⁨standard input⁩:248
+#: ⁨standard input⁩:248 ⁨standard input⁩:83
 msgid "Logo of the client"
 msgstr "Logo du client"
 
@@ -2414,8 +2416,8 @@ msgstr "Contact principal (destinataire et signataire)"
 msgid "Main project manager"
 msgstr "Chef de projet principal"
 
-#: src/DirectHelpdesk.php:747 ⁨standard input⁩:65 ⁨standard input⁩:142
-#: ⁨standard input⁩:84 ⁨standard input⁩:43 ⁨standard input⁩:44 ⁨standard input⁩:121
+#: src/DirectHelpdesk.php:747 ⁨standard input⁩:142 ⁨standard input⁩:65
+#: ⁨standard input⁩:43 ⁨standard input⁩:44 ⁨standard input⁩:121 ⁨standard input⁩:84
 msgid "Main tech lead"
 msgstr "Tech lead responsable"
 
@@ -2455,8 +2457,8 @@ msgstr[0] "Gestion des catégories de tâches"
 msgstr[1] "Gestion des catégories de tâches"
 msgstr[2] "Gestion des catégories de tâches"
 
-#: src/WizardController.php:2146 src/WizardController.php:2163
-#: src/Contract.php:76 ⁨standard input⁩:129 ⁨standard input⁩:42
+#: src/Contract.php:76 src/WizardController.php:2146
+#: src/WizardController.php:2163 ⁨standard input⁩:129 ⁨standard input⁩:42
 msgid "Management type"
 msgstr "Type de gestion"
 
@@ -2493,17 +2495,17 @@ msgstr "Des champs obligatoires sont manquants"
 msgid "Missing table"
 msgstr "Table manquante"
 
-#: ⁨standard input⁩:79 ⁨standard input⁩:122
+#: ⁨standard input⁩:122 ⁨standard input⁩:79
 msgid "Mobile"
 msgstr "Mobile"
 
-#: ⁨standard input⁩:43 ⁨standard input⁩:46 ⁨standard input⁩:224 ⁨standard input⁩:312
-#: ⁨standard input⁩:44
+#: ⁨standard input⁩:44 ⁨standard input⁩:46 ⁨standard input⁩:43 ⁨standard input⁩:224
+#: ⁨standard input⁩:312
 msgid "Mobile phone"
 msgstr "Mobile"
 
 #: src/Monthly.php:429 src/Followup.php:884 ⁨standard input⁩:141
-#: ⁨standard input⁩:67 ⁨standard input⁩:63
+#: ⁨standard input⁩:63 ⁨standard input⁩:67
 msgid "Mode of management"
 msgstr "Mode de gestion"
 
@@ -2521,12 +2523,12 @@ msgstr "Modèle %s: Les sections vides sont préremplies à partir de ce fichier
 msgid "Models of the sections by operating system"
 msgstr "Modèles des sections par système d'exploitation"
 
-#: ⁨standard input⁩:94 ⁨standard input⁩:172
+#: ⁨standard input⁩:172 ⁨standard input⁩:94
 msgid "Modified since the last generation"
 msgstr "Modifiée depuis la dernière génération"
 
-#: src/Monthly.php:53 src/Entity.php:134 src/Entity.php:368 ⁨standard input⁩:42
-#: ⁨standard input⁩:34
+#: src/Monthly.php:53 src/Entity.php:134 src/Entity.php:368 ⁨standard input⁩:34
+#: ⁨standard input⁩:42
 msgid "Monthly follow-up"
 msgstr "Suivi mensuel"
 
@@ -2534,7 +2536,7 @@ msgstr "Suivi mensuel"
 msgid "Monthly price of the subscription level"
 msgstr "Prix mensuel du niveau de souscription"
 
-#: ⁨standard input⁩:304 ⁨standard input⁩:90
+#: ⁨standard input⁩:90 ⁨standard input⁩:304
 msgid "Monthly price per subscription excl. VAT"
 msgstr "Prix mensuel HT par abonnement"
 
@@ -2542,7 +2544,7 @@ msgstr "Prix mensuel HT par abonnement"
 msgid "Monthly price per user excl. VAT"
 msgstr "Prix mensuel HT par utilisateur"
 
-#: ⁨standard input⁩:311 ⁨standard input⁩:97
+#: ⁨standard input⁩:97 ⁨standard input⁩:311
 msgid "Months"
 msgstr "Mois"
 
@@ -2556,11 +2558,11 @@ msgstr "Plus de %d heures"
 msgid "More than %d months"
 msgstr "Plus de %d mois"
 
-#: ⁨standard input⁩:64 ⁨standard input⁩:233 ⁨standard input⁩:60 ⁨standard input⁩:106
+#: ⁨standard input⁩:60 ⁨standard input⁩:233 ⁨standard input⁩:106 ⁨standard input⁩:64
 msgid "Move down"
 msgstr "Descendre"
 
-#: ⁨standard input⁩:61 ⁨standard input⁩:230 ⁨standard input⁩:59 ⁨standard input⁩:105
+#: ⁨standard input⁩:59 ⁨standard input⁩:230 ⁨standard input⁩:105 ⁨standard input⁩:61
 msgid "Move up"
 msgstr "Monter"
 
@@ -2572,10 +2574,10 @@ msgstr "Gestion des déplacements"
 msgid "Moving report"
 msgstr "Déplacement"
 
-#: ⁨standard input⁩:41 ⁨standard input⁩:44 ⁨standard input⁩:59 ⁨standard input⁩:57
-#: ⁨standard input⁩:222 ⁨standard input⁩:309 ⁨standard input⁩:104 ⁨standard input⁩:134
-#: ⁨standard input⁩:55 ⁨standard input⁩:65 ⁨standard input⁩:45 ⁨standard input⁩:67
-#: ⁨standard input⁩:118 ⁨standard input⁩:77
+#: ⁨standard input⁩:77 ⁨standard input⁩:67 ⁨standard input⁩:118 ⁨standard input⁩:134
+#: ⁨standard input⁩:45 ⁨standard input⁩:65 ⁨standard input⁩:55 ⁨standard input⁩:41
+#: ⁨standard input⁩:44 ⁨standard input⁩:104 ⁨standard input⁩:57 ⁨standard input⁩:222
+#: ⁨standard input⁩:309 ⁨standard input⁩:59
 msgid "Name"
 msgstr "Nom"
 
@@ -2618,8 +2620,8 @@ msgstr "Nouvelle entité"
 msgid "New intervention"
 msgstr "Nouvelle prestation"
 
-#: ⁨standard input⁩:53 ⁨standard input⁩:174 ⁨standard input⁩:226 ⁨standard input⁩:147
-#: ⁨standard input⁩:61 ⁨standard input⁩:57 ⁨standard input⁩:150
+#: ⁨standard input⁩:57 ⁨standard input⁩:61 ⁨standard input⁩:150 ⁨standard input⁩:147
+#: ⁨standard input⁩:53 ⁨standard input⁩:174 ⁨standard input⁩:226
 msgid "New proposal"
 msgstr "Nouvelle proposition"
 
@@ -2631,8 +2633,8 @@ msgstr "Nouvelle souscription"
 msgid "New version"
 msgstr "Nouvelle version"
 
-#: ⁨standard input⁩:117 ⁨standard input⁩:152 ⁨standard input⁩:129 ⁨standard input⁩:130
-#: ⁨standard input⁩:99 ⁨standard input⁩:60 ⁨standard input⁩:137
+#: ⁨standard input⁩:137 ⁨standard input⁩:99 ⁨standard input⁩:129 ⁨standard input⁩:130
+#: ⁨standard input⁩:60 ⁨standard input⁩:152 ⁨standard input⁩:117
 msgid "Next"
 msgstr "Suivant"
 
@@ -2683,7 +2685,7 @@ msgstr "Aucune annexe retenue pour l'instant."
 msgid "No archived client with unbilled hours."
 msgstr "Aucun client archivé avec des heures non facturées."
 
-#: ⁨standard input⁩:345 ⁨standard input⁩:77
+#: ⁨standard input⁩:77 ⁨standard input⁩:345
 msgid "No business contact"
 msgstr "Pas de commercial trouvé"
 
@@ -2767,7 +2769,7 @@ msgstr "Pas de prospect"
 msgid "No level"
 msgstr "Pas de niveau"
 
-#: ⁨standard input⁩:105 ⁨standard input⁩:98
+#: ⁨standard input⁩:98 ⁨standard input⁩:105
 msgid ""
 "No logo: the header of the document will have none. Add it from the customer "
 "sheet."
@@ -2823,7 +2825,7 @@ msgstr ""
 "Aucun chef de projet n'est déclaré dans la configuration (onglet Avant-"
 "vente) : saisissez les informations ci-dessous, ou laissez-les vides."
 
-#: ⁨standard input⁩:85 ⁨standard input⁩:155
+#: ⁨standard input⁩:155 ⁨standard input⁩:85
 msgid "No proposal in progress."
 msgstr "Aucune proposition en cours."
 
@@ -2851,8 +2853,8 @@ msgstr "Pas de tarif trouvé"
 msgid "No reports found"
 msgstr "Pas de rapports d'interventions trouvés"
 
-#: ⁨standard input⁩:56 ⁨standard input⁩:39 ⁨standard input⁩:98 ⁨standard input⁩:69
-#: ⁨standard input⁩:104 ⁨standard input⁩:152
+#: ⁨standard input⁩:104 ⁨standard input⁩:56 ⁨standard input⁩:39 ⁨standard input⁩:98
+#: ⁨standard input⁩:69 ⁨standard input⁩:152
 msgid "No results found"
 msgstr "Pas de résultat trouvé"
 
@@ -3005,7 +3007,7 @@ msgstr "Le nombre de jours doit être supérieur à 0"
 msgid "Number of hours by day"
 msgstr "Nombre d'heures par jour"
 
-#: ⁨standard input⁩:98 ⁨standard input⁩:62
+#: ⁨standard input⁩:62 ⁨standard input⁩:98
 msgid "Number of months"
 msgstr "Nombre de mois"
 
@@ -3127,7 +3129,7 @@ msgstr "Ouvert depuis (jours)"
 msgid "Opening date"
 msgstr "Date d'ouverture"
 
-#: src/Dex.php:88 ⁨standard input⁩:52 ⁨standard input⁩:40
+#: src/Dex.php:88 ⁨standard input⁩:40 ⁨standard input⁩:52
 msgid "Operating document"
 msgid_plural "Operating documents"
 msgstr[0] " Document d'exploitation"
@@ -3138,12 +3140,12 @@ msgstr[2] " Documents d'exploitation"
 msgid "Operating documents"
 msgstr " Documents d'exploitation"
 
-#: src/DexWizard.php:726 src/DatWizard.php:723 ⁨standard input⁩:67
-#: ⁨standard input⁩:84 ⁨standard input⁩:77
+#: src/DexWizard.php:726 src/DatWizard.php:723 ⁨standard input⁩:77
+#: ⁨standard input⁩:67 ⁨standard input⁩:84
 msgid "Operating system"
 msgstr "Système d'exploitation"
 
-#: ⁨standard input⁩:50 ⁨standard input⁩:110 ⁨standard input⁩:37 ⁨standard input⁩:40
+#: ⁨standard input⁩:40 ⁨standard input⁩:37 ⁨standard input⁩:50 ⁨standard input⁩:110
 msgid "Optional"
 msgstr "Optionnel"
 
@@ -3166,12 +3168,12 @@ msgstr[0] "Origine de la demande"
 msgstr[1] "Origines des demandes"
 msgstr[2] "Origines des demandes"
 
-#: src/CriDetail.php:1607 src/CriPDF.php:596 ⁨standard input⁩:59
+#: src/CriPDF.php:596 src/CriDetail.php:1607 ⁨standard input⁩:59
 #: ⁨standard input⁩:74
 msgid "Out of contract"
 msgstr "Hors contrat"
 
-#: ⁨standard input⁩:73 ⁨standard input⁩:169
+#: ⁨standard input⁩:169 ⁨standard input⁩:73
 msgid "Outcome of the proposal"
 msgstr "Issue de la proposition"
 
@@ -3235,11 +3237,11 @@ msgstr "En attente"
 msgid "Period comment"
 msgstr "Commentaires de la prestation"
 
-#: src/Config.php:292 src/ContractDay.php:60 src/ContractDay.php:62
-#: src/WizardController.php:1955 src/WizardController.php:2030
-#: src/WizardController.php:2147 src/WizardController.php:2164
-#: src/Followup.php:848 src/Entity.php:489 ⁨standard input⁩:52 ⁨standard input⁩:35
-#: ⁨standard input⁩:36 ⁨standard input⁩:45
+#: src/ContractDay.php:60 src/ContractDay.php:62 src/WizardController.php:1955
+#: src/WizardController.php:2030 src/WizardController.php:2147
+#: src/WizardController.php:2164 src/Entity.php:489 src/Config.php:292
+#: src/Followup.php:848 ⁨standard input⁩:36 ⁨standard input⁩:35 ⁨standard input⁩:52
+#: ⁨standard input⁩:45
 msgid "Period of contract"
 msgid_plural "Periods of contract"
 msgstr[0] "Prestation du contrat"
@@ -3260,10 +3262,10 @@ msgstr "Prestations du contrat"
 msgid "Person in charge"
 msgstr "Responsable"
 
-#: ⁨standard input⁩:42 ⁨standard input⁩:45 ⁨standard input⁩:154 ⁨standard input⁩:72
+#: ⁨standard input⁩:117 ⁨standard input⁩:241 ⁨standard input⁩:95 ⁨standard input⁩:80
+#: ⁨standard input⁩:121 ⁨standard input⁩:73 ⁨standard input⁩:69 ⁨standard input⁩:154
+#: ⁨standard input⁩:42 ⁨standard input⁩:43 ⁨standard input⁩:45 ⁨standard input⁩:72
 #: ⁨standard input⁩:103 ⁨standard input⁩:223 ⁨standard input⁩:310 ⁨standard input⁩:311
-#: ⁨standard input⁩:43 ⁨standard input⁩:73 ⁨standard input⁩:69 ⁨standard input⁩:80
-#: ⁨standard input⁩:121 ⁨standard input⁩:95 ⁨standard input⁩:117 ⁨standard input⁩:241
 msgid "Phone"
 msgid_plural "Phones"
 msgstr[0] "Téléphone"
@@ -3274,7 +3276,7 @@ msgstr[2] "Téléphones"
 msgid "Phone 2"
 msgstr "Téléphone 2"
 
-#: ⁨standard input⁩:62 ⁨standard input⁩:175 ⁨standard input⁩:47 ⁨standard input⁩:78
+#: ⁨standard input⁩:47 ⁨standard input⁩:62 ⁨standard input⁩:175 ⁨standard input⁩:78
 #: ⁨standard input⁩:79
 msgid "Picture"
 msgstr "Logo"
@@ -3342,19 +3344,19 @@ msgstr "Portail"
 msgid "Portrait PDF"
 msgstr "PDF au format portrait"
 
-#: ⁨standard input⁩:71 ⁨standard input⁩:53 ⁨standard input⁩:97 ⁨standard input⁩:69
-#: ⁨standard input⁩:107 ⁨standard input⁩:52
+#: ⁨standard input⁩:53 ⁨standard input⁩:71 ⁨standard input⁩:107 ⁨standard input⁩:69
+#: ⁨standard input⁩:52 ⁨standard input⁩:97
 msgctxt "button"
 msgid "Post"
 msgstr "Envoyer"
 
-#: ⁨standard input⁩:78 ⁨standard input⁩:138 ⁨standard input⁩:100 ⁨standard input⁩:76
-#: ⁨standard input⁩:228
+#: ⁨standard input⁩:228 ⁨standard input⁩:76 ⁨standard input⁩:100 ⁨standard input⁩:78
+#: ⁨standard input⁩:138
 msgid "Postal code"
 msgstr "Code postal"
 
-#: src/ContractDay.php:128 src/ContractDay.php:443 ⁨standard input⁩:81
-#: ⁨standard input⁩:76
+#: src/ContractDay.php:128 src/ContractDay.php:443 ⁨standard input⁩:76
+#: ⁨standard input⁩:81
 msgid "Postponement"
 msgstr "Report"
 
@@ -3362,8 +3364,8 @@ msgstr "Report"
 msgid "Pre-fill from a contract template"
 msgstr "Préremplir depuis un modèle de contrat"
 
-#: front/presale.form.php:43 src/Profile.php:121 src/PresaleConfig.php:46
-#: ⁨standard input⁩:51 ⁨standard input⁩:49 ⁨standard input⁩:46 ⁨standard input⁩:50
+#: src/Profile.php:121 src/PresaleConfig.php:46 front/presale.form.php:43
+#: ⁨standard input⁩:50 ⁨standard input⁩:46 ⁨standard input⁩:51 ⁨standard input⁩:49
 msgid "Pre-sales"
 msgstr "Avant-vente"
 
@@ -3413,15 +3415,16 @@ msgstr ""
 msgid "Predefined task informations"
 msgstr "Informations de tâches prédéfinies"
 
-#: src/Dashboard.php:191 src/Dashboard.php:333 src/Dashboard.php:388
-#: src/Dashboard.php:483 src/NotificationTargetContract.php:121
-#: src/NotificationTargetContract.php:156 ⁨standard input⁩:209
+#: src/NotificationTargetContract.php:121
+#: src/NotificationTargetContract.php:156 src/Dashboard.php:191
+#: src/Dashboard.php:333 src/Dashboard.php:388 src/Dashboard.php:483
+#: ⁨standard input⁩:209
 msgid "Prestation"
 msgstr "Prestation"
 
-#: ⁨standard input⁩:102 ⁨standard input⁩:113 ⁨standard input⁩:148 ⁨standard input⁩:60
-#: ⁨standard input⁩:126 ⁨standard input⁩:86 ⁨standard input⁩:56 ⁨standard input⁩:124
-#: ⁨standard input⁩:133
+#: ⁨standard input⁩:124 ⁨standard input⁩:133 ⁨standard input⁩:86 ⁨standard input⁩:60
+#: ⁨standard input⁩:126 ⁨standard input⁩:56 ⁨standard input⁩:148 ⁨standard input⁩:102
+#: ⁨standard input⁩:113
 msgid "Previous"
 msgstr "Précédent"
 
@@ -3433,7 +3436,7 @@ msgstr "Ayant déjà eu un contrat"
 msgid "Price"
 msgstr "Prix"
 
-#: ⁨standard input⁩:88 ⁨standard input⁩:303 ⁨standard input⁩:53 ⁨standard input⁩:89
+#: ⁨standard input⁩:53 ⁨standard input⁩:89 ⁨standard input⁩:88 ⁨standard input⁩:303
 msgid "Price excl. VAT"
 msgstr "Prix HT"
 
@@ -3469,21 +3472,21 @@ msgstr "Processus utilisés"
 msgid "Production"
 msgstr "Production"
 
-#: ⁨standard input⁩:70 ⁨standard input⁩:60
+#: ⁨standard input⁩:60 ⁨standard input⁩:70
 msgid "Progress"
 msgstr "Avancement"
 
-#: src/PresaleUser.php:97 src/ProjectManager.php:48
-#: src/NotificationTargetPresaleProposal.php:67
+#: src/PresaleUser.php:97 src/NotificationTargetPresaleProposal.php:67
 #: src/NotificationTargetPresaleProposal.php:140 src/PresaleProposal.php:251
-#: ⁨standard input⁩:35 ⁨standard input⁩:63 ⁨standard input⁩:48 ⁨standard input⁩:120
+#: src/ProjectManager.php:48 ⁨standard input⁩:63 ⁨standard input⁩:120
+#: ⁨standard input⁩:48 ⁨standard input⁩:35
 msgid "Project manager"
 msgid_plural "Project managers"
 msgstr[0] "Chef de projet"
 msgstr[1] "Chefs de projet"
 msgstr[2] "Chefs de projet"
 
-#: src/PresaleWizard.php:82 ⁨standard input⁩:69 ⁨standard input⁩:114
+#: src/PresaleWizard.php:82 ⁨standard input⁩:114 ⁨standard input⁩:69
 msgid "Proposal"
 msgstr "Proposition"
 
@@ -3503,8 +3506,8 @@ msgstr "Proposition perdue"
 msgid "Proposal won"
 msgstr "Proposition gagnée"
 
-#: src/Entity.php:142 src/Entity.php:246 src/Entity.php:408 ⁨standard input⁩:47
-#: ⁨standard input⁩:100 ⁨standard input⁩:147
+#: src/Entity.php:142 src/Entity.php:246 src/Entity.php:408 ⁨standard input⁩:100
+#: ⁨standard input⁩:147 ⁨standard input⁩:47
 msgid "Proposals in progress"
 msgstr "Propositions en cours"
 
@@ -3525,8 +3528,8 @@ msgid "Proposals won"
 msgstr "Propositions gagnées"
 
 #: src/NotificationTargetPresaleProposal.php:134 src/PresaleClient.php:51
-#: src/PresaleProposal.php:212 ⁨standard input⁩:105 ⁨standard input⁩:79
-#: ⁨standard input⁩:68 ⁨standard input⁩:59 ⁨standard input⁩:101
+#: src/PresaleProposal.php:212 ⁨standard input⁩:59 ⁨standard input⁩:101
+#: ⁨standard input⁩:79 ⁨standard input⁩:68 ⁨standard input⁩:105
 msgid "Prospect"
 msgid_plural "Prospects"
 msgstr[0] "Prospect"
@@ -3555,11 +3558,11 @@ msgstr "Éditeur"
 msgid "Publisher customer account ID"
 msgstr "ID du compte client chez l'éditeur"
 
-#: front/editorsubscription.form.php:111 src/EditorSubscription.php:55
-#: src/NotificationTargetPresaleProposal.php:141 src/Entity.php:146
-#: src/Entity.php:375 src/Entity.php:424 ⁨standard input⁩:42 ⁨standard input⁩:66
-#: ⁨standard input⁩:83 ⁨standard input⁩:43 ⁨standard input⁩:39 ⁨standard input⁩:223
-#: ⁨standard input⁩:102
+#: src/NotificationTargetPresaleProposal.php:141 src/EditorSubscription.php:55
+#: src/Entity.php:146 src/Entity.php:375 src/Entity.php:424
+#: front/editorsubscription.form.php:111 ⁨standard input⁩:223 ⁨standard input⁩:102
+#: ⁨standard input⁩:42 ⁨standard input⁩:39 ⁨standard input⁩:66 ⁨standard input⁩:43
+#: ⁨standard input⁩:83
 msgid "Publisher subscription"
 msgid_plural "Publisher subscriptions"
 msgstr[0] "Souscription éditeur"
@@ -3602,7 +3605,7 @@ msgstr "Objet"
 msgid "Put on hold"
 msgstr "Mettre en attente"
 
-#: ⁨standard input⁩:93 ⁨standard input⁩:308 ⁨standard input⁩:58 ⁨standard input⁩:94
+#: ⁨standard input⁩:58 ⁨standard input⁩:94 ⁨standard input⁩:93 ⁨standard input⁩:308
 msgid "Quantity"
 msgstr "Quantité"
 
@@ -3626,7 +3629,7 @@ msgstr "Réactiver"
 msgid "Reassigned"
 msgstr "Réassigné"
 
-#: ⁨standard input⁩:60 ⁨standard input⁩:92 ⁨standard input⁩:105
+#: ⁨standard input⁩:60 ⁨standard input⁩:105 ⁨standard input⁩:92
 msgid "Recipient"
 msgstr "Destinataire"
 
@@ -3645,8 +3648,8 @@ msgstr "Référence"
 
 #: src/NotificationTargetEditorSubscription.php:106
 #: src/NotificationTargetEditorSubscription.php:143
-#: src/EditorSubscription.php:179 ⁨standard input⁩:72 ⁨standard input⁩:150
-#: ⁨standard input⁩:101 ⁨standard input⁩:34
+#: src/EditorSubscription.php:179 ⁨standard input⁩:72 ⁨standard input⁩:101
+#: ⁨standard input⁩:150 ⁨standard input⁩:34
 msgid "Referenced name at the publisher"
 msgstr "Nom référencé chez l'éditeur"
 
@@ -3662,7 +3665,7 @@ msgstr "Contact référent"
 msgid "Refused"
 msgstr "Refusé"
 
-#: src/Cri.php:284 src/CriDetail.php:719
+#: src/CriDetail.php:719 src/Cri.php:284
 msgid "Regenerate the intervention report"
 msgstr "Regénérer le rapport d'intervention"
 
@@ -3678,7 +3681,7 @@ msgstr "Réinitialisation du wizard"
 msgid "Remaining"
 msgstr "Restant"
 
-#: ⁨standard input⁩:63 ⁨standard input⁩:210 ⁨standard input⁩:42
+#: ⁨standard input⁩:210 ⁨standard input⁩:63 ⁨standard input⁩:42
 msgid "Remaining days"
 msgstr "Jours restants"
 
@@ -3784,8 +3787,8 @@ msgstr[0] "Gestion des droits"
 msgstr[1] "Gestion des droits"
 msgstr[2] "Gestion des droits"
 
-#: src/PresaleConversion.php:649 ⁨standard input⁩:84 ⁨standard input⁩:58
-#: ⁨standard input⁩:87 ⁨standard input⁩:119 ⁨standard input⁩:107
+#: src/PresaleConversion.php:649 ⁨standard input⁩:107 ⁨standard input⁩:84
+#: ⁨standard input⁩:119 ⁨standard input⁩:58 ⁨standard input⁩:87
 msgid "Role"
 msgstr "Fonction"
 
@@ -3810,9 +3813,8 @@ msgid "SSO technology"
 msgstr "Technologie SSO"
 
 #: src/PresaleUser.php:96 src/NotificationTargetPresaleProposal.php:66
-#: src/NotificationTargetPresaleProposal.php:139 src/Entity.php:1168
-#: src/PresaleProposal.php:243 ⁨standard input⁩:62 ⁨standard input⁩:48
-#: ⁨standard input⁩:119
+#: src/NotificationTargetPresaleProposal.php:139 src/PresaleProposal.php:243
+#: src/Entity.php:1168 ⁨standard input⁩:62 ⁨standard input⁩:119 ⁨standard input⁩:48
 msgid "Sales representative"
 msgstr "Commercial"
 
@@ -3820,9 +3822,9 @@ msgstr "Commercial"
 msgid "Sales representative and project manager"
 msgstr "Commercial et chef de projet"
 
-#: ⁨standard input⁩:80 ⁨standard input⁩:134 ⁨standard input⁩:110 ⁨standard input⁩:158
-#: ⁨standard input⁩:156 ⁨standard input⁩:72 ⁨standard input⁩:34 ⁨standard input⁩:49
-#: ⁨standard input⁩:141 ⁨standard input⁩:94
+#: ⁨standard input⁩:141 ⁨standard input⁩:110 ⁨standard input⁩:158 ⁨standard input⁩:72
+#: ⁨standard input⁩:34 ⁨standard input⁩:49 ⁨standard input⁩:80 ⁨standard input⁩:134
+#: ⁨standard input⁩:94 ⁨standard input⁩:156
 msgctxt "button"
 msgid "Save"
 msgstr "Sauvegarder"
@@ -3855,11 +3857,11 @@ msgstr "Vérification du schéma"
 msgid "Scripts to watch"
 msgstr "Scripts à superviser"
 
-#: ⁨standard input⁩:47 ⁨standard input⁩:127 ⁨standard input⁩:50 ⁨standard input⁩:53
+#: ⁨standard input⁩:53 ⁨standard input⁩:127 ⁨standard input⁩:50 ⁨standard input⁩:47
 msgid "Search"
 msgstr "Rechercher"
 
-#: ⁨standard input⁩:58 ⁨standard input⁩:105
+#: ⁨standard input⁩:105 ⁨standard input⁩:58
 msgctxt "button"
 msgid "Search"
 msgstr "Rechercher"
@@ -3906,8 +3908,8 @@ msgstr "Envoyer la liste des souscriptions éditeurs expirées"
 msgid "Sent"
 msgstr "Envoyé"
 
-#: src/DexServer.php:79 src/DatServer.php:78 ⁨standard input⁩:75
-#: ⁨standard input⁩:76
+#: src/DexServer.php:79 src/DatServer.php:78 ⁨standard input⁩:76
+#: ⁨standard input⁩:75
 msgid "Server"
 msgid_plural "Servers"
 msgstr[0] "Serveur"
@@ -3953,7 +3955,7 @@ msgstr "Définir comme tech lead responsable"
 msgid "Set at the first generation"
 msgstr "Attribuée à la première génération"
 
-#: ⁨standard input⁩:98 ⁨standard input⁩:91
+#: ⁨standard input⁩:91 ⁨standard input⁩:98
 msgid "Set by the generation."
 msgstr "Fixée par la génération."
 
@@ -4026,14 +4028,14 @@ msgstr "Commencer"
 
 #: src/NotificationTargetEditorSubscription.php:109
 #: src/NotificationTargetEditorSubscription.php:146
-#: src/EditorSubscription.php:186 ⁨standard input⁩:93 ⁨standard input⁩:208
-#: ⁨standard input⁩:105 ⁨standard input⁩:40 ⁨standard input⁩:39 ⁨standard input⁩:193
-#: ⁨standard input⁩:75 ⁨standard input⁩:111
+#: src/EditorSubscription.php:186 ⁨standard input⁩:93 ⁨standard input⁩:75
+#: ⁨standard input⁩:40 ⁨standard input⁩:105 ⁨standard input⁩:208 ⁨standard input⁩:39
+#: ⁨standard input⁩:193 ⁨standard input⁩:111
 msgid "Start date"
 msgstr "Date de début"
 
-#: ⁨standard input⁩:80 ⁨standard input⁩:148 ⁨standard input⁩:110 ⁨standard input⁩:78
-#: ⁨standard input⁩:234
+#: ⁨standard input⁩:234 ⁨standard input⁩:78 ⁨standard input⁩:110 ⁨standard input⁩:80
+#: ⁨standard input⁩:148
 msgid "State"
 msgstr "Etat"
 
@@ -4062,9 +4064,9 @@ msgstr "Statut des processus"
 msgid "State of ticket created"
 msgstr "État du ticket créé"
 
-#: ⁨standard input⁩:42 ⁨standard input⁩:248 ⁨standard input⁩:62 ⁨standard input⁩:88
-#: ⁨standard input⁩:81 ⁨standard input⁩:89 ⁨standard input⁩:55 ⁨standard input⁩:56
-#: ⁨standard input⁩:69
+#: ⁨standard input⁩:55 ⁨standard input⁩:56 ⁨standard input⁩:69 ⁨standard input⁩:89
+#: ⁨standard input⁩:81 ⁨standard input⁩:88 ⁨standard input⁩:62 ⁨standard input⁩:42
+#: ⁨standard input⁩:248
 msgid "Status"
 msgstr "Statut"
 
@@ -4092,11 +4094,12 @@ msgstr "Annexe de souscription de la proposition"
 msgid "Subscription annex: no estimate in days."
 msgstr "Annexe de souscription : pas de chiffrage en jours."
 
+#: src/SubscriptionLevel.php:48
 #: src/NotificationTargetEditorSubscription.php:108
 #: src/NotificationTargetEditorSubscription.php:145
 #: src/EditorSubscription.php:182 src/EditorSubscription.php:808
-#: src/EditorSubscription.php:863 src/SubscriptionLevel.php:48
-#: ⁨standard input⁩:78 ⁨standard input⁩:152 ⁨standard input⁩:104 ⁨standard input⁩:90
+#: src/EditorSubscription.php:863 ⁨standard input⁩:78 ⁨standard input⁩:104
+#: ⁨standard input⁩:152 ⁨standard input⁩:90
 msgid "Subscription level"
 msgid_plural "Subscription levels"
 msgstr[0] "Niveau de souscription"
@@ -4119,7 +4122,7 @@ msgstr "Type de souscription"
 msgid "Subscription type is required"
 msgstr "Le type de souscription est obligatoire"
 
-#: ⁨standard input⁩:309 ⁨standard input⁩:95
+#: ⁨standard input⁩:95 ⁨standard input⁩:309
 msgid "Subscriptions"
 msgstr "Abonnements"
 
@@ -4139,8 +4142,8 @@ msgstr "Souscriptions en cours"
 msgid "Suggested queries"
 msgstr "Requêtes suggérées"
 
-#: src/DexWizard.php:75 src/Entity.php:336 src/DatWizard.php:79
-#: ⁨standard input⁩:125 ⁨standard input⁩:56 ⁨standard input⁩:106 ⁨standard input⁩:123
+#: src/Entity.php:336 src/DexWizard.php:75 src/DatWizard.php:79
+#: ⁨standard input⁩:56 ⁨standard input⁩:123 ⁨standard input⁩:106 ⁨standard input⁩:125
 msgid "Summary"
 msgstr "Résumé"
 
@@ -4232,7 +4235,7 @@ msgstr "Tech lead: %s"
 msgid "Technical Assistance"
 msgstr "Assistance Technique"
 
-#: src/Dat.php:79 ⁨standard input⁩:52 ⁨standard input⁩:40
+#: src/Dat.php:79 ⁨standard input⁩:40 ⁨standard input⁩:52
 msgid "Technical architecture document"
 msgid_plural "Technical architecture documents"
 msgstr[0] "Dossier d'architecture technique"
@@ -4243,8 +4246,8 @@ msgstr[2] "Dossiers d'architecture technique"
 msgid "Technical architecture documents"
 msgstr "Dossiers d'architecture technique"
 
-#: src/CriPDF.php:448 ⁨standard input⁩:249 ⁨standard input⁩:36 ⁨standard input⁩:72
-#: ⁨standard input⁩:40 ⁨standard input⁩:139 ⁨standard input⁩:216 ⁨standard input⁩:164
+#: src/CriPDF.php:448 ⁨standard input⁩:36 ⁨standard input⁩:72 ⁨standard input⁩:40
+#: ⁨standard input⁩:249 ⁨standard input⁩:139 ⁨standard input⁩:216 ⁨standard input⁩:164
 #: ⁨standard input⁩:45
 msgid "Technician"
 msgid_plural "Technicians"
@@ -4261,8 +4264,8 @@ msgid "Technician group"
 msgstr "Groupe de technicien"
 
 #: src/CriDetail.php:582 src/CriDetail.php:841 src/CriDetail.php:934
-#: src/CriDetail.php:1445 src/CriDetail.php:1454 ⁨standard input⁩:42
-#: ⁨standard input⁩:53
+#: src/CriDetail.php:1445 src/CriDetail.php:1454 ⁨standard input⁩:53
+#: ⁨standard input⁩:42
 msgid "Technicians"
 msgstr "Intervenants"
 
@@ -4274,7 +4277,7 @@ msgstr "Tester la connexion"
 msgid "Thanks to select a intervention type"
 msgstr "Merci de sélectionner un type d'intervention"
 
-#: src/Config.php:217 src/KifloClient.php:161
+#: src/KifloClient.php:161 src/Config.php:217
 msgid "The Kiflo API URL must point to a kiflo.com host."
 msgstr "L'URL de l'API Kiflo doit pointer vers un hôte kiflo.com."
 
@@ -4428,9 +4431,9 @@ msgstr ""
 "Les coordonnées ci-dessous sont celles des propositions : l'entité elle-même "
 "n'est pas modifiée."
 
-#: src/PresaleGenerator.php:454 src/PresaleGenerator.php:471
-#: src/DexGenerator.php:190 src/DexGenerator.php:207 src/DatGenerator.php:196
-#: src/DatGenerator.php:213
+#: src/DatGenerator.php:196 src/DatGenerator.php:213 src/DexGenerator.php:190
+#: src/DexGenerator.php:207 src/PresaleGenerator.php:454
+#: src/PresaleGenerator.php:471
 msgid "The document could not be stored."
 msgstr "Le document n'a pas pu être enregistré."
 
@@ -4846,7 +4849,7 @@ msgstr ""
 msgid "This user is not declared for the pre-sales."
 msgstr "Cet utilisateur n'est pas déclaré pour l'avant-vente."
 
-#: ⁨standard input⁩:37 ⁨standard input⁩:246 ⁨standard input⁩:33
+#: ⁨standard input⁩:33 ⁨standard input⁩:37 ⁨standard input⁩:246
 msgid "Ticket"
 msgid_plural "Tickets"
 msgstr[0] "Ticket"
@@ -4875,9 +4878,9 @@ msgstr "Tickets sans CRI"
 msgid "Time justified"
 msgstr "Temps justifé"
 
-#: ⁨standard input⁩:34 ⁨standard input⁩:70 ⁨standard input⁩:38 ⁨standard input⁩:114
-#: ⁨standard input⁩:60 ⁨standard input⁩:90 ⁨standard input⁩:64 ⁨standard input⁩:247
-#: ⁨standard input⁩:139
+#: ⁨standard input⁩:139 ⁨standard input⁩:247 ⁨standard input⁩:34 ⁨standard input⁩:70
+#: ⁨standard input⁩:64 ⁨standard input⁩:38 ⁨standard input⁩:60 ⁨standard input⁩:114
+#: ⁨standard input⁩:90
 msgid "Title"
 msgstr "Titre"
 
@@ -4899,8 +4902,8 @@ msgid "Too many requests sent to Kiflo (429): try again later."
 msgstr ""
 "Trop de requêtes envoyées à Kiflo (429) : veuillez réessayer plus tard."
 
-#: ⁨standard input⁩:50 ⁨standard input⁩:175 ⁨standard input⁩:71 ⁨standard input⁩:82
-#: ⁨standard input⁩:94 ⁨standard input⁩:167 ⁨standard input⁩:43
+#: ⁨standard input⁩:82 ⁨standard input⁩:94 ⁨standard input⁩:167 ⁨standard input⁩:175
+#: ⁨standard input⁩:43 ⁨standard input⁩:50 ⁨standard input⁩:71
 msgid "Total"
 msgstr "Total"
 
@@ -4912,7 +4915,7 @@ msgstr "Total (en jours)"
 msgid "Total (in hours)"
 msgstr "Total (en heures)"
 
-#: src/ContractDay.php:445 src/Followup.php:856 src/Gantt.php:401
+#: src/ContractDay.php:445 src/Gantt.php:401 src/Followup.php:856
 #: ⁨standard input⁩:119
 msgid "Total consummated"
 msgstr "Total consommé"
@@ -4921,23 +4924,23 @@ msgstr "Total consommé"
 msgid "Total duration"
 msgstr "Durée totale"
 
-#: src/ContractDay.php:448 src/Monthly.php:450 src/Followup.php:859
+#: src/Monthly.php:450 src/ContractDay.php:448 src/Followup.php:859
 #: ⁨standard input⁩:123
 msgid "Total exceeding"
 msgstr "Total dépassement"
 
-#: ⁨standard input⁩:312 ⁨standard input⁩:344 ⁨standard input⁩:98 ⁨standard input⁩:71
-#: ⁨standard input⁩:142
+#: ⁨standard input⁩:98 ⁨standard input⁩:71 ⁨standard input⁩:142 ⁨standard input⁩:312
+#: ⁨standard input⁩:344
 msgid "Total excl. VAT"
 msgstr "Total HT"
 
 #: src/NotificationTargetPresaleProposal.php:137 src/PresaleProposal.php:259
-#: ⁨standard input⁩:106 ⁨standard input⁩:71
+#: ⁨standard input⁩:71 ⁨standard input⁩:106
 msgid "Total excluding VAT"
 msgstr "Total HT"
 
-#: src/NotificationTargetPresaleProposal.php:138 ⁨standard input⁩:346
-#: ⁨standard input⁩:73 ⁨standard input⁩:144
+#: src/NotificationTargetPresaleProposal.php:138 ⁨standard input⁩:73
+#: ⁨standard input⁩:144 ⁨standard input⁩:346
 msgid "Total incl. VAT"
 msgstr "Total TTC"
 
@@ -4949,9 +4952,10 @@ msgstr "Nombre de forfait de déplacement"
 msgid "Total production"
 msgstr "Total consommation mensuelle"
 
-#: src/ContractDay.php:447 src/Followup.php:857 src/Dashboard.php:192
-#: src/Dashboard.php:484 src/NotificationTargetContract.php:120
-#: src/NotificationTargetContract.php:155 hook.php:1072 ⁨standard input⁩:122
+#: src/NotificationTargetContract.php:120
+#: src/NotificationTargetContract.php:155 src/ContractDay.php:447
+#: src/Dashboard.php:192 src/Dashboard.php:484 src/Followup.php:857
+#: hook.php:1072 ⁨standard input⁩:122
 msgid "Total remaining"
 msgstr "Total restant"
 
@@ -4985,23 +4989,23 @@ msgstr "Déplacement (en jours)"
 
 #: src/NotificationTargetEditorSubscription.php:107
 #: src/NotificationTargetEditorSubscription.php:144
-#: src/EditorSubscription.php:181 ⁨standard input⁩:55 ⁨standard input⁩:116
-#: ⁨standard input⁩:45 ⁨standard input⁩:226 ⁨standard input⁩:151 ⁨standard input⁩:103
-#: ⁨standard input⁩:60 ⁨standard input⁩:90
+#: src/EditorSubscription.php:181 ⁨standard input⁩:55 ⁨standard input⁩:90
+#: ⁨standard input⁩:103 ⁨standard input⁩:45 ⁨standard input⁩:151 ⁨standard input⁩:226
+#: ⁨standard input⁩:116 ⁨standard input⁩:60
 msgid "Type"
 msgid_plural "Types"
 msgstr[0] "Type"
 msgstr[1] "Types"
 msgstr[2] "Types"
 
-#: src/Monthly.php:430 src/Followup.php:852
-#: src/NotificationTargetPresaleProposal.php:136 src/PresaleProposal.php:229
-#: ⁨standard input⁩:61 ⁨standard input⁩:62 ⁨standard input⁩:116
+#: src/NotificationTargetPresaleProposal.php:136 src/Monthly.php:430
+#: src/PresaleProposal.php:229 src/Followup.php:852 ⁨standard input⁩:61
+#: ⁨standard input⁩:116 ⁨standard input⁩:62
 msgid "Type of contract"
 msgstr "Type de contrat"
 
 #: src/ContractDay.php:162 src/ContractDay.php:800 src/Followup.php:886
-#: ⁨standard input⁩:142 ⁨standard input⁩:58 ⁨standard input⁩:67
+#: ⁨standard input⁩:142 ⁨standard input⁩:67 ⁨standard input⁩:58
 msgid "Type of service contract"
 msgstr "Type de contrat de service"
 
@@ -5065,7 +5069,7 @@ msgstr "Action inconnue"
 msgid "Unknown annex model"
 msgstr "Modèle d'annexe inconnu"
 
-#: src/PresaleWizard.php:962 src/PresaleClient.php:377
+#: src/PresaleClient.php:377 src/PresaleWizard.php:962
 msgid "Unknown customer"
 msgstr "Client inconnu"
 
@@ -5089,7 +5093,7 @@ msgstr "Interventions non planifiées"
 msgid "Until"
 msgstr "Jusqu'à"
 
-#: ⁨standard input⁩:210 ⁨standard input⁩:270 ⁨standard input⁩:105
+#: ⁨standard input⁩:210 ⁨standard input⁩:105 ⁨standard input⁩:270
 msgid "Update"
 msgstr "Mettre à jour"
 
@@ -5156,7 +5160,7 @@ msgstr ""
 "Déposez d'abord ces modèles Word dans la configuration (onglet Avant-"
 "vente) : %s."
 
-#: ⁨standard input⁩:61 ⁨standard input⁩:89
+#: ⁨standard input⁩:89 ⁨standard input⁩:61
 msgid "Uploaded template"
 msgstr "Modèle déposé"
 
@@ -5196,14 +5200,14 @@ msgstr "Utiliser l'avant-vente"
 msgid "Use this entity"
 msgstr "Utiliser cette entité"
 
-#: ⁨standard input⁩:54 ⁨standard input⁩:46 ⁨standard input⁩:36 ⁨standard input⁩:41
+#: ⁨standard input⁩:36 ⁨standard input⁩:41 ⁨standard input⁩:54 ⁨standard input⁩:46
 msgid "User"
 msgid_plural "Users"
 msgstr[0] "Utilisateur"
 msgstr[1] "Utilisateurs"
 msgstr[2] "Utilisateurs"
 
-#: src/WizardController.php:1971 src/InterventionStakeholder.php:52
+#: src/InterventionStakeholder.php:52 src/WizardController.php:1971
 #: ⁨standard input⁩:36
 msgid "User affected"
 msgid_plural "Users affected"
@@ -5219,7 +5223,7 @@ msgstr "Intervenant déjà ajouté"
 msgid "Users holding a central profile on the customers entity."
 msgstr "Utilisateurs ayant un profil central sur l'entité des clients."
 
-#: ⁨standard input⁩:182 ⁨standard input⁩:345 ⁨standard input⁩:72 ⁨standard input⁩:143
+#: ⁨standard input⁩:72 ⁨standard input⁩:143 ⁨standard input⁩:182 ⁨standard input⁩:345
 msgid "VAT"
 msgstr "TVA"
 
@@ -5231,8 +5235,8 @@ msgstr "TVA non applicable"
 msgid "VAT not applicable: amounts excluding taxes."
 msgstr "TVA non applicable : montants hors taxes."
 
-#: src/PresaleAnnexType.php:147 src/PresaleAnnexType.php:480 ⁨standard input⁩:254
-#: ⁨standard input⁩:141
+#: src/PresaleAnnexType.php:147 src/PresaleAnnexType.php:480 ⁨standard input⁩:141
+#: ⁨standard input⁩:254
 msgid "VAT rate (%)"
 msgstr "Taux de TVA (%)"
 
@@ -5249,7 +5253,7 @@ msgstr "Valider le chiffrage ? Le commercial est informé qu'il est prêt."
 msgid "Validated by %s"
 msgstr "Validé par %s"
 
-#: ⁨standard input⁩:68 ⁨standard input⁩:96 ⁨standard input⁩:89 ⁨standard input⁩:118
+#: ⁨standard input⁩:118 ⁨standard input⁩:89 ⁨standard input⁩:68 ⁨standard input⁩:96
 msgid "Version"
 msgstr "Version"
 
@@ -5294,8 +5298,8 @@ msgstr "Informations sur le serveur web"
 msgid "Web server installation"
 msgstr "Installation du serveur web"
 
-#: src/PresaleOrigin.php:192 ⁨standard input⁩:75 ⁨standard input⁩:113
-#: ⁨standard input⁩:89 ⁨standard input⁩:74 ⁨standard input⁩:218
+#: src/PresaleOrigin.php:192 ⁨standard input⁩:218 ⁨standard input⁩:74
+#: ⁨standard input⁩:89 ⁨standard input⁩:75 ⁨standard input⁩:113
 msgid "Website"
 msgstr "Site web"
 
@@ -5376,7 +5380,7 @@ msgstr "Modèle Word des dossiers d'architecture technique"
 msgid "Wording of the activities"
 msgstr "Libellé des activités"
 
-#: src/Entity.php:1163 src/CriPDF.php:471
+#: src/CriPDF.php:471 src/Entity.php:1163
 msgid "Year"
 msgstr "Année"
 
@@ -5404,7 +5408,7 @@ msgstr "un modèle d'annexe peut décrire une souscription éditeur."
 msgid "before"
 msgstr "avant"
 
-#: ⁨standard input⁩:55 ⁨standard input⁩:89 ⁨standard input⁩:52
+#: ⁨standard input⁩:52 ⁨standard input⁩:55 ⁨standard input⁩:89
 msgid "day"
 msgid_plural "days"
 msgstr[0] "jour"
@@ -5451,7 +5455,7 @@ msgstr "jours-homme"
 msgid "of period of contract"
 msgstr "de la prestation de contrat"
 
-#: src/CriDetail.php:1434 src/CriPDF.php:298 src/CriPDF.php:654
+#: src/CriPDF.php:298 src/CriPDF.php:654 src/CriDetail.php:1434
 msgid "of this intervention"
 msgstr "d'intervention"
 
